@@ -107,6 +107,17 @@
     "speakerProfile": "https://speakers.acm.org/speakers/said_21322"
   },
   "media": {
-    "comment": "I comment on recommender systems and personalization, how algorithms shape what people see and hear, responsible and sustainable AI, and research integrity in academic publishing."
+    "comment": "I comment on recommender systems and personalization, how algorithms shape what people see and hear, responsible and sustainable AI, and research integrity in academic publishing.",
+    "topics": [
+      {
+        "id": "ai-papers",
+        "title": "AI-generated papers published under researchers’ names"
+      },
+      {
+        "id": "music-taste",
+        "title": "How music taste changes with age",
+        "paper": "2025-golubovikj-soundtracks"
+      }
+    ]
   }
 }

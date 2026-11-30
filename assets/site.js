@@ -150,6 +150,7 @@
       let n = 0;
       entries.forEach(entry => { entry.hidden = !terms.every(t => normalize(entry.dataset.pressSearch).includes(t)); if (!entry.hidden) n++; });
       document.querySelector('#press-count').textContent = `${n} ${n === 1 ? 'story' : 'stories'}`;
+      document.querySelectorAll('[data-press-topic]').forEach(topic => { topic.hidden = !topic.querySelector('[data-press-search]:not([hidden])'); });
       document.querySelector('#press-empty').hidden = n !== 0;
     });
   }

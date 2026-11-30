@@ -74,6 +74,8 @@ Add new entries at the top of `content/press.json`, with `date` (`"Nov. 9, 2026"
 - `"selected": "true"` lists the entry under Highlights. The newest selected entry also appears in Recent updates on the homepage.
 - `"homepage": "true"` pins the entry to Recent updates instead.
 - `"category": "opinion"` lists the entry under Opinion articles.
+- `"category": "commentary"` lists the entry under Commentary (where you were asked to comment as an expert).
+- Everything else is coverage of your research. Give it a `topic` id from `media.topics` in `content/site.json`, which sets each topic's heading, order and optional related `paper`. Coverage without a known topic goes under Other coverage.
 - When an article is republished elsewhere, give every copy the same `syndication_group` and mark one with `"syndication_lead": "true"`. The other copies are listed under it.
 - `note` adds a line under the entry.
 

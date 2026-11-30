@@ -8,7 +8,8 @@
     "icon": "text",
     "comment": "Republished from Synced (机器之心).",
     "category": "publishing",
-    "syndication_group": "synced-ai-slop-2026"
+    "syndication_group": "synced-ai-slop-2026",
+    "topic": "ai-papers"
   },
   {
     "date": "Nov. 16, 2026",
@@ -19,7 +20,8 @@
     "icon": "text",
     "comment": "English translation of the Synced (机器之心) article.",
     "category": "publishing",
-    "syndication_group": "synced-ai-slop-2026"
+    "syndication_group": "synced-ai-slop-2026",
+    "topic": "ai-papers"
   },
   {
     "date": "Sept. 29, 2026",
@@ -43,7 +45,8 @@
     "note": "Research integrity and academic publishing",
     "homepage": "true",
     "syndication_group": "the-ai-slop-2026",
-    "syndication_lead": "true"
+    "syndication_lead": "true",
+    "topic": "ai-papers"
   },
   {
     "date": "Nov. 13, 2026",
@@ -55,7 +58,8 @@
     "comment": "Republished from Times Higher Education.",
     "category": "publishing",
     "note": "Research integrity and academic publishing",
-    "syndication_group": "the-ai-slop-2026"
+    "syndication_group": "the-ai-slop-2026",
+    "topic": "ai-papers"
   },
   {
     "date": "Nov. 12, 2026",
@@ -66,7 +70,8 @@
     "icon": "video",
     "category": "publishing",
     "selected": "true",
-    "note": "Research integrity and academic publishing"
+    "note": "Research integrity and academic publishing",
+    "topic": "ai-papers"
   },
   {
     "date": "Nov. 18, 2026",
@@ -75,7 +80,8 @@
     "language": "English",
     "link": "https://www.thecooldown.com/green-tech/swedish-professor-ai-slop-paper-journal/",
     "icon": "text",
-    "category": "publishing"
+    "category": "publishing",
+    "topic": "ai-papers"
   },
   {
     "date": "Nov. 16, 2026",
@@ -84,7 +90,8 @@
     "language": "English",
     "link": "https://legalinsurrection.com/2026/11/fake-academic-journals-publish-ai-generated-papers-under-professors-names/",
     "icon": "text",
-    "category": "publishing"
+    "category": "publishing",
+    "topic": "ai-papers"
   },
   {
     "date": "Nov. 16, 2026",
@@ -96,7 +103,8 @@
     "comment": "Based on the Times Higher Education investigation. Republished by [Phoenix / ifeng](https://tech.ifeng.com/c/8y66ndEo8Rc) and [PEdaily](https://m.pedaily.cn/news/571902).",
     "category": "publishing",
     "syndication_group": "synced-ai-slop-2026",
-    "syndication_lead": "true"
+    "syndication_lead": "true",
+    "topic": "ai-papers"
   },
   {
     "date": "Nov. 16, 2026",
@@ -107,7 +115,8 @@
     "icon": "text",
     "comment": "Also available as an adapted English translation: [The Robot Belt — AI Slop Papers Borrow Famous Names](https://robotbelt.com/ai-slop-papers-fake-authors-hinton-feifei-li/) (Nov. 17, 2026).",
     "category": "publishing",
-    "syndication_group": "synced-ai-slop-2026"
+    "syndication_group": "synced-ai-slop-2026",
+    "topic": "ai-papers"
   },
   {
     "date": "Nov. 14, 2026",
@@ -116,7 +125,8 @@
     "language": "English",
     "link": "https://casrai.org/news/ai-slop-papers-published-under-academics-names-2026",
     "icon": "text",
-    "category": "publishing"
+    "category": "publishing",
+    "topic": "ai-papers"
   },
   {
     "date": "Nov. 11, 2026",
@@ -125,7 +135,8 @@
     "language": "English",
     "link": "https://edufabtech.com/news/predatory-journals-ai-papers-stanford-berkeley-names",
     "icon": "text",
-    "category": "publishing"
+    "category": "publishing",
+    "topic": "ai-papers"
   },
   {
     "date": "Nov. 10, 2026",
@@ -134,7 +145,8 @@
     "language": "English",
     "link": "https://educationpost.in/news/global-education/ai-generated-research-papers-published-under-names-of-prominent-academics-without-consent",
     "icon": "text",
-    "category": "publishing"
+    "category": "publishing",
+    "topic": "ai-papers"
   },
   {
     "date": "Aug. 11, 2026",
@@ -162,7 +174,8 @@
     "language": "Swedish",
     "link": "https://www.gp.se/kultur/ja-du-har-battre-musiksmak-an-dina-barn.c47ec753-e6cf-46fe-b581-215ce32e40e4",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Mar. 12, 2026",
@@ -171,7 +184,8 @@
     "language": "Swedish",
     "link": "https://www.gp.se/kultur/har-ar-aren-som-betyder-allt-for-din-musiksmak.0d9bb04d-9642-49b6-8408-aa1a66b885bd",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Oct. 5, 2025",
@@ -182,7 +196,8 @@
     "icon": "text",
     "pic": "previews/neurosciencenews-music-mood-feeling.jpg",
     "category": "research",
-    "selected": "true"
+    "selected": "true",
+    "topic": "music-taste"
   },
   {
     "date": "Oct. 7, 2025",
@@ -191,7 +206,8 @@
     "language": "Polish",
     "link": "https://antyweb.pl/gust-muzyczny-u-ludzi",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 14, 2025",
@@ -202,7 +218,8 @@
     "icon": "text",
     "pic": "previews/deutschlandfunk-lieblingslieder.jpg",
     "category": "research",
-    "selected": "true"
+    "selected": "true",
+    "topic": "music-taste"
   },
   {
     "date": "Oct. 1, 2025",
@@ -211,7 +228,8 @@
     "language": "English",
     "link": "https://www.journee-mondiale.com/en/the-surprising-reason-your-brain-craves-old-music-after-33-and-how-it-boosts-mood/",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 29, 2025",
@@ -220,7 +238,8 @@
     "language": "Portuguese",
     "link": "https://www.diariodasaude.com.br/news.php?article=idade-refina-gosto-musicial&id=17041",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 14, 2025",
@@ -231,7 +250,8 @@
     "icon": "audio",
     "pic": "previews/sverigesradio-musiksmak.jpg",
     "category": "research",
-    "selected": "true"
+    "selected": "true",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 28, 2025",
@@ -241,7 +261,8 @@
     "link": "https://omni.se/darfor-har-din-musiksmak-inte-utvecklats-sen-tonaren/a/73bPqw",
     "icon": "text",
     "pic": "previews/omni-musiksmak-inte-utvecklats.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 28, 2025",
@@ -250,7 +271,8 @@
     "language": "English",
     "link": "https://www.yourtango.com/self/reasons-older-people-listen-same-songs-repeat",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 27, 2025",
@@ -259,7 +281,8 @@
     "language": "Polish",
     "link": "https://www.national-geographic.pl/nauka/czy-zauwazyles-ze-z-wiekiem-sluchasz-w-kolko-tych-samych-utworow-naukowcy-przeanalizowali-popularny-serwis-muzyczny/",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 24, 2025",
@@ -268,7 +291,8 @@
     "language": "German",
     "link": "https://www.welt.de/wissenschaft/article68c7d4ec6bad3b46cdd0503b/Musik-Wie-sich-unser-Musikgeschmack-im-Laufe-des-Lebens-veraendert.html",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 21, 2025",
@@ -277,7 +301,8 @@
     "language": "English",
     "link": "https://qazinform.com/news/how-our-music-taste-changes-with-age-new-study-b10717",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 16, 2025",
@@ -286,7 +311,8 @@
     "language": "Czech",
     "link": "https://ct24.ceskatelevize.cz/clanek/kultura/soundtrack-zivota-se-starnutim-ridne-365098",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 15, 2025",
@@ -295,7 +321,8 @@
     "language": "German",
     "link": "https://kurier.at/wissen/musik-alter-vorlieben-psyche-interessen/403082451",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 14, 2025",
@@ -307,7 +334,8 @@
     "comment": "Source: dpa.",
     "pic": "previews/welt-lieblingslieder.jpg",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 14, 2025",
@@ -316,7 +344,8 @@
     "language": "Swedish",
     "link": "https://www.na.se/noje/din-musiksmak-avslojar-din-alder/",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -327,7 +356,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -338,7 +368,8 @@
     "icon": "text",
     "comment": "Source: Keystone-SDA.",
     "category": "research",
-    "syndication_group": "keystone-music-2025"
+    "syndication_group": "keystone-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -351,7 +382,8 @@
     "category": "research",
     "syndication_group": "keystone-music-2025",
     "syndication_lead": "true",
-    "syndication_note": "Keystone-SDA news agency story"
+    "syndication_note": "Keystone-SDA news agency story",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -362,7 +394,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -373,7 +406,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -384,7 +418,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -395,7 +430,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -406,7 +442,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -417,7 +454,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -428,7 +466,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -439,7 +478,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -450,7 +490,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -461,7 +502,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -472,7 +514,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -483,7 +526,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -494,7 +538,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -505,7 +550,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -516,7 +562,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -527,7 +574,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 9, 2025",
@@ -540,7 +588,8 @@
     "category": "research",
     "syndication_group": "gu-press-music-2025",
     "syndication_lead": "true",
-    "syndication_note": "University of Gothenburg press release"
+    "syndication_note": "University of Gothenburg press release",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 9, 2025",
@@ -551,7 +600,8 @@
     "icon": "text",
     "pic": "previews/dn-favoritlatarna-farre.jpg",
     "category": "research",
-    "selected": "true"
+    "selected": "true",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -562,7 +612,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -573,7 +624,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -584,7 +636,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -595,7 +648,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -606,7 +660,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -617,7 +672,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Aug. 24, 2026",
@@ -676,7 +732,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -687,7 +744,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -698,7 +756,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -709,7 +768,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -720,7 +780,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -731,7 +792,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -742,7 +804,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -753,7 +816,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -764,7 +828,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -775,7 +840,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -786,7 +852,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -797,7 +864,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -807,7 +875,8 @@
     "link": "https://www.nw.de/nachrichten/wissenschaft/24174474_Im-Alter-hat-man-weniger-Lieblingslieder.html",
     "icon": "text",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -818,7 +887,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -829,7 +899,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -840,7 +911,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -851,7 +923,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -864,7 +937,8 @@
     "category": "research",
     "syndication_group": "dpa-music-2025",
     "syndication_lead": "true",
-    "syndication_note": "dpa news agency story"
+    "syndication_note": "dpa news agency story",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -875,7 +949,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -886,7 +961,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -897,7 +973,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -908,7 +985,8 @@
     "icon": "text",
     "comment": "Source: Keystone-SDA.",
     "category": "research",
-    "syndication_group": "keystone-music-2025"
+    "syndication_group": "keystone-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -919,7 +997,8 @@
     "icon": "text",
     "comment": "Source: Keystone-SDA.",
     "category": "research",
-    "syndication_group": "keystone-music-2025"
+    "syndication_group": "keystone-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 14, 2025",
@@ -928,7 +1007,8 @@
     "language": "German",
     "link": "https://www.jungewelt.de/artikel/508319.musikgenuss-spiel-s-noch-einmal-siri.html",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 13, 2025",
@@ -938,7 +1018,8 @@
     "link": "https://www.sverigesradio.se/artikel/musiksmak-smalnar-av-hos-aldre-atervander-till-det-gamla-valbekanta",
     "icon": "audio",
     "pic": "previews/sr-musiksmak-smalnar.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 13, 2025",
@@ -947,7 +1028,8 @@
     "language": "Polish",
     "link": "https://myszkow365.pl/pl/14_kultura/56858_im-jestesmy-starsi-tym-mniej-mamy-ulubionych-piosenek.html",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 12, 2025",
@@ -957,7 +1039,8 @@
     "link": "https://www.svt.se/nyheter/lokalt/jonkoping/nya-studien-fran-ju-sa-forandras-din-musiksmak",
     "icon": "text",
     "pic": "previews/svt-ny-studie-musiksmak.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 12, 2025",
@@ -969,7 +1052,8 @@
     "pic": "previews/nautilus-musical-taste-narrow.jpg",
     "category": "research",
     "syndication_group": "nautilus-music-2025",
-    "syndication_lead": "true"
+    "syndication_lead": "true",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 12, 2025",
@@ -978,7 +1062,8 @@
     "language": "Bulgarian",
     "link": "https://nauka.offnews.bg/chovekat/muzikalniat-vkus-se-razshiriava-v-mladostta-no-se-sviva-s-vazrastta-202301.html",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 12, 2025",
@@ -987,7 +1072,8 @@
     "language": "Spanish",
     "link": "https://www.elgrafico.mx/viral/2025/09/12/usuarios-critican-que-spotify-no-ve-la-diferencia-entre-adultos-y-jovenes/?outputType=amp",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sep. 12, 2025",
@@ -997,7 +1083,8 @@
     "link": "https://www.yahoo.com/lifestyle/articles/does-musical-taste-narrow-age-095000940.html",
     "icon": "text",
     "category": "research",
-    "syndication_group": "nautilus-music-2025"
+    "syndication_group": "nautilus-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 11, 2025",
@@ -1007,7 +1094,8 @@
     "link": "https://www.mdr.de/wissen/psychologie-sozialwissenschaften/musik-hoeren-geschmack-veraendert-sich-im-alter-100.html",
     "icon": "text",
     "pic": "previews/mdr-musik-hoeren.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 11, 2025",
@@ -1017,7 +1105,8 @@
     "link": "https://www.manset.az/cemiyyet/151876/yas-artdiqca-musiqi-zovqu-nece-deyisirnbsp",
     "icon": "text",
     "pic": "previews/manset-musiqi-zovqu.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 11, 2025",
@@ -1027,7 +1116,8 @@
     "link": "https://30science.com/2025/09/news/piu-invecchiamo-meno-canzoni-preferite-abbiamo/",
     "icon": "text",
     "pic": "previews/30science-meno-canzoni-preferite.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 11, 2025",
@@ -1037,7 +1127,8 @@
     "link": "https://www.earth.com/news/music-taste-broadens-in-youth-but-narrows-with-age/",
     "icon": "text",
     "pic": "previews/earth-music-taste-narrows.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 11, 2025",
@@ -1047,7 +1138,8 @@
     "link": "https://www.ismorbo.com/a-medida-que-envejecemos-nuestro-gusto-musical-se-reduce-a-menos-canciones-segun-estudio/",
     "icon": "text",
     "pic": "previews/ismorbo-gusto-musical.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 11, 2025",
@@ -1057,7 +1149,8 @@
     "link": "https://www.quotidiano.net/magazine/quante-canzoni-preferite-aggiungiamo-playlist-n4mmacal",
     "icon": "text",
     "pic": "previews/quotidiano-canzoni-preferite.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 11, 2025",
@@ -1068,7 +1161,8 @@
     "icon": "text",
     "pic": "previews/big-musiqi-zovqleri.jpg",
     "category": "research",
-    "syndication_group": "azeri-music-2025"
+    "syndication_group": "azeri-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 11, 2025",
@@ -1080,7 +1174,8 @@
     "pic": "previews/si24-glasbeni-okus.jpg",
     "category": "research",
     "syndication_group": "si24-music-2025",
-    "syndication_lead": "true"
+    "syndication_lead": "true",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 11, 2025",
@@ -1090,7 +1185,8 @@
     "link": "https://meteofor.ro/news/stiinta-si-spatiu/nostalgia-invinge-noutatea-cum-se-schimba-gusturile-muzicale-odata-cu-varsta/",
     "icon": "text",
     "pic": "previews/meteo-for-gusturi-muzicale.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 11, 2025",
@@ -1100,7 +1196,8 @@
     "link": "https://zdrowie-polakow.pl/nawyki-sluchowe-zmieniaja-sie-z-wiekiem/",
     "icon": "text",
     "pic": "previews/zdrowie-polakow-nawyki-sluchowe.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 10, 2025",
@@ -1112,7 +1209,8 @@
     "pic": "previews/eldebate-canciones-favoritas.jpg",
     "category": "research",
     "syndication_group": "eldebate-music-2025",
-    "syndication_lead": "true"
+    "syndication_lead": "true",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 10, 2025",
@@ -1122,7 +1220,8 @@
     "link": "https://gaffa.se/nyheter/2025/september/aldre-lyssnar-mindre-pa-nytt-mer-pa-favoriterna/",
     "icon": "text",
     "pic": "previews/gaffa-aldre-lyssnar.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 10, 2025",
@@ -1132,7 +1231,8 @@
     "link": "https://www.dagensps.se/life-science/upptackt-det-enda-som-blir-smalare-med-aren/",
     "icon": "text",
     "pic": "previews/dps-upptackt-smalare-med-aren.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 10, 2025",
@@ -1142,7 +1242,8 @@
     "link": "https://www.dr.dk/nyheder/kultur/jo-aeldre-du-bliver-desto-mere-snaever-bliver-din-musiksmag",
     "icon": "text",
     "pic": "previews/dr-musiksmag-snaever.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 10, 2025",
@@ -1152,7 +1253,8 @@
     "link": "https://www.lizzynet.de/wws/9.php#/wws/soundtrack-des-lebens.php",
     "icon": "text",
     "pic": "previews/lizzynet-soundtrack-lebens.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 10, 2025",
@@ -1164,7 +1266,8 @@
     "pic": "previews/heute-musikgeschmack-alter.jpg",
     "category": "research",
     "syndication_group": "heute-music-2025",
-    "syndication_lead": "true"
+    "syndication_lead": "true",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 10, 2025",
@@ -1176,7 +1279,8 @@
     "pic": "previews/kopalniawiedzy-muzyka-sluchanie.jpg",
     "category": "research",
     "syndication_group": "kopalnia-music-2025",
-    "syndication_lead": "true"
+    "syndication_lead": "true",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 10, 2025",
@@ -1187,7 +1291,8 @@
     "icon": "text",
     "pic": "previews/onet-muzyczne-gust.jpg",
     "category": "research",
-    "syndication_group": "kopalnia-music-2025"
+    "syndication_group": "kopalnia-music-2025",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 10, 2025",
@@ -1199,7 +1304,8 @@
     "pic": "previews/qaynarinfo-musiqi-zovqleri.jpg",
     "category": "research",
     "syndication_group": "azeri-music-2025",
-    "syndication_lead": "true"
+    "syndication_lead": "true",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 10, 2025",
@@ -1209,7 +1315,8 @@
     "link": "https://poisknews.ru/psihologiya/chto-slushayut-v-15-i-v-50-issledovanie-iz-geteborga-udivilo-industriyu/",
     "icon": "text",
     "pic": "previews/poisk-what-do-we-listen.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 10, 2025",
@@ -1219,7 +1326,8 @@
     "link": "https://news.rambler.ua/tech/55275786-stalo-izvestno-kak-muzykalnye-vkusy-menyayutsya-s-vozrastom/",
     "icon": "text",
     "pic": "previews/rambler-muzykalnye-vkusy.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 10, 2025",
@@ -1229,7 +1337,8 @@
     "link": "https://www.infobae.com/tendencias/2025/09/10/musica-y-recuerdos-como-la-seleccion-de-canciones-cambia-con-la-edad/",
     "icon": "text",
     "pic": "previews/infobae-musica-recuerdos.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 9, 2025",
@@ -1239,7 +1348,8 @@
     "link": "https://www.iflscience.com/as-we-grow-older-our-music-taste-appears-to-narrow-to-fewer-songs-80750",
     "icon": "text",
     "pic": "previews/iflscience-music-taste-narrows.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 9, 2025",
@@ -1249,7 +1359,8 @@
     "link": "https://www.forskning.se/2025/09/09/musiksmak-andras-med-aldern/",
     "icon": "text",
     "pic": "previews/forskning-musiksmak-alder.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 9, 2025",
@@ -1259,7 +1370,8 @@
     "link": "https://www.fortuneita.com/2025/09/09/musica-le-preferenze-cambiano-con-leta-ecco-come/",
     "icon": "text",
     "pic": "previews/fortune-musica-le-preferenze.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 9, 2025",
@@ -1269,7 +1381,8 @@
     "link": "https://www.rmf24.pl/nauka/news-z-wiekiem-wracamy-do-ulubionych-hitow-z-mlodosci-naukowcy-zn,nId,8018931",
     "icon": "text",
     "pic": "previews/rmf24-wiekiem-wracamy.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 9, 2025",
@@ -1279,7 +1392,8 @@
     "link": "https://scienmag.com/as-we-age-our-list-of-favorite-songs-shrinks/",
     "icon": "text",
     "pic": "previews/scienmag-favorite-songs-shrinks.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 9, 2025",
@@ -1289,7 +1403,8 @@
     "link": "https://lambertini.net/perche-con-leta-abbiamo-sempre-meno-canzoni-preferite-lo-studio-che-svela-come-cambia-il-nostro-gusto-musicale/",
     "icon": "text",
     "pic": "previews/lambertini-gusto-musicale.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 9, 2025",
@@ -1299,7 +1414,8 @@
     "link": "https://www.yeeyi.com/news/details/2793189/",
     "icon": "text",
     "pic": "previews/yeeyi-age-music-taste.jpg",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "date": "Sept. 9, 2025",
@@ -1308,7 +1424,8 @@
     "language": "Swedish",
     "link": "https://www.jp.se/kultur-noje/ju-forskare-sa-har-din-musiksmak-forandrats/",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "outlet": "MSN",
@@ -1317,7 +1434,8 @@
     "link": "https://www.msn.com/en-us/news/technology/the-older-we-get-the-fewer-favorite-songs-we-have-study-shows/ar-AA1Mcps2",
     "icon": "text",
     "category": "research",
-    "syndication_group": "gu-press-music-2025"
+    "syndication_group": "gu-press-music-2025",
+    "topic": "music-taste"
   },
   {
     "outlet": "MSN",
@@ -1326,7 +1444,8 @@
     "link": "https://www.msn.com/de-at/nachrichten/other/so-wandelt-sich-unser-musikgeschmack-mit-dem-alter/ar-AA1MgLKX",
     "icon": "text",
     "category": "research",
-    "syndication_group": "heute-music-2025"
+    "syndication_group": "heute-music-2025",
+    "topic": "music-taste"
   },
   {
     "outlet": "SVT Play",
@@ -1334,7 +1453,8 @@
     "language": "Swedish",
     "link": "https://www.svtplay.se/video/ep599bE/morgonstudion/igar-06-00?video=visa&position=2870",
     "icon": "video",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "outlet": "MSN",
@@ -1343,7 +1463,8 @@
     "link": "https://www.msn.com/es-es/entretenimiento/musica/por-qu%C3%A9-con-la-edad-tenemos-menos-canciones-favoritas-seg%C3%BAn-la-ciencia/ar-AA1Meyc8",
     "icon": "text",
     "category": "research",
-    "syndication_group": "eldebate-music-2025"
+    "syndication_group": "eldebate-music-2025",
+    "topic": "music-taste"
   },
   {
     "outlet": "lokalnodogajanje.si",
@@ -1352,7 +1473,8 @@
     "link": "https://lokalnodogajanje.si/objava/2025-09-11-kako-starost-vpliva-na-glasbeni-okus",
     "icon": "text",
     "category": "research",
-    "syndication_group": "si24-music-2025"
+    "syndication_group": "si24-music-2025",
+    "topic": "music-taste"
   },
   {
     "outlet": "Naxi Radio",
@@ -1360,7 +1482,8 @@
     "language": "Serbian",
     "link": "https://www.naxi.rs/kako-se-nas-muzicki-ukus-menja-sa-godinama",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "outlet": "blue News",
@@ -1369,7 +1492,8 @@
     "link": "https://www.bluewin.ch/en/entertainment/according-to-a-study-people-have-fewer-favorite-songs-in-old-age-2869758.html",
     "icon": "text",
     "category": "research",
-    "syndication_group": "keystone-music-2025"
+    "syndication_group": "keystone-music-2025",
+    "topic": "music-taste"
   },
   {
     "outlet": "Daily Ninja",
@@ -1378,7 +1502,8 @@
     "link": "https://www.daily-ninja.com/de/article/im-alter-hat-man-weniger-lieblingslieder-2792341",
     "icon": "text",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "outlet": "Tageblatt",
@@ -1388,7 +1513,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "outlet": "Mannheimer Morgen",
@@ -1397,7 +1523,8 @@
     "link": "https://www.mannheimer-morgen.de/deutschland-welt_artikel,-wissenschaft-im-alter-hat-man-weniger-lieblingslieder-_arid,2328049.html",
     "icon": "text",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "outlet": "GEO",
@@ -1406,7 +1533,8 @@
     "link": "https://www.geo.de/wissen/studie--im-alter-hat-man-weniger-lieblingslieder-36053534.html",
     "icon": "text",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "outlet": "DIE ZEIT",
@@ -1416,7 +1544,8 @@
     "icon": "text",
     "comment": "Source: dpa.",
     "category": "research",
-    "syndication_group": "dpa-music-2025"
+    "syndication_group": "dpa-music-2025",
+    "topic": "music-taste"
   },
   {
     "outlet": "Discover Magazine",
@@ -1424,7 +1553,8 @@
     "language": "English",
     "link": "https://www.discovermagazine.com/as-we-age-nostalgia-rather-than-trends-controls-the-music-we-enjoy-48030",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "outlet": "The Weekly Journal",
@@ -1432,7 +1562,8 @@
     "language": "English",
     "link": "https://www.wjournalpr.com/lifestyle/why-people-have-fewer-favorite-songs-as-they-age/article_8640a340-3e41-54cb-9829-c7d0844298bc.html",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   },
   {
     "outlet": "MSN",
@@ -1440,6 +1571,7 @@
     "language": "English",
     "link": "https://www.msn.com/en-us/news/opinion/people-have-fewer-favourite-songs-as-they-get-older/ar-AA1NpLlx",
     "icon": "text",
-    "category": "research"
+    "category": "research",
+    "topic": "music-taste"
   }
 ]
