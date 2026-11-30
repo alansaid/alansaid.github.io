@@ -1,0 +1,20 @@
+{
+  "title": "Social Drones for Health and Well-being",
+  "authors": [
+    "Mohammad Obaid",
+    "Kıvanç Tatar",
+    "Mikael Wiberg",
+    "alan",
+    "Mattias Rost",
+    "Alexandra Weilenmann",
+    "Wafa Johal",
+    "Friederike Eyssel"
+  ],
+  "date": "2022-10-01",
+  "publication_types": [
+    "paper-conference"
+  ],
+  "publication": "*Adjunct Proceedings of the 2022 Nordic Human-Computer Interaction Conference*",
+  "doi": "10.1145/3547522.3547709",
+  "abstract": "Drone activities in our daily lives are on the rise, so is the need to advance research on how to design drones that can interact with human users in an autonomous and socially acceptable way. The focus of this workshop is to discuss this emerging technology in the context of health and well-being applications. In particular, we take an interdisciplinary approach to understand how to empower drones with more autonomous and AI-driven social features, hence leveraging possible methods, behaviors, and solutions for AI driven social drones in the context of health and well-being. The main activities of this workshop will entail hands on activities and discussions in collaborative format. The expected outcomes aim at building up synergies between participants to lead future steps in the domain of autonomous social drones in health care and well-being."
+}

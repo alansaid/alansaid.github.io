@@ -1,0 +1,13 @@
+{
+  "title": "Non-transparent recommender system evaluation leads to misleading results",
+  "authors": [
+    "alan",
+    "Alejandro Bellogín"
+  ],
+  "date": "2015-01-01",
+  "publication_types": [
+    "article-journal"
+  ],
+  "publication": "*Tiny Transactions on Computer Science*",
+  "abstract": "Recommender systems have become a ubiquitous feature on the World Wide Web. Today, most websites use some form of recommendation to heighten their users’ experience. They do so by analyzing what items users have interacted with previously and analyze the interaction patterns generated."
+}

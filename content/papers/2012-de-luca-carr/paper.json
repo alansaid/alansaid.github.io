@@ -1,0 +1,16 @@
+{
+  "title": "2nd workshop on context-awareness in retrieval and recommendation",
+  "authors": [
+    "Ernesto William De Luca",
+    "Matthias Böhmer",
+    "alan",
+    "Ed H. Chi"
+  ],
+  "date": "2012-01-01",
+  "publication_types": [
+    "paper-conference"
+  ],
+  "publication": "*International Conference on Intelligent User Interfaces, Proceedings IUI*",
+  "doi": "10.1145/2166966.2167061",
+  "abstract": "Context-aware information is widely available in various ways and is becoming more and more important for enhancing retrieval performance and recommendation results. The current main issue to cope with is not only recommending or retrieving the most relevant items and content, but defining them ad hoc. Other relevant issues include personalizing and adapting the information and the way it is displayed to the user's current situation and interests. Ubiquitous computing further provides new means for capturing user feedback on items and providing information. Copyright © 2012 ACM."
+}

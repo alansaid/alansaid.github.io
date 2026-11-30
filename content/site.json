@@ -1,0 +1,112 @@
+{
+  "home": {
+    "featured": {
+      "paper": "2026-wegmeth-carbon",
+      "label": "Sustainability · ACM TORS 2026",
+      "title": "Green Recommender Systems: Understanding and Minimizing the Carbon Footprint of AI-Powered Personalization",
+      "text": "An analysis of the energy use and carbon footprint of recommender-system research.",
+      "links": [
+        {
+          "name": "Preprint",
+          "url": "https://arxiv.org/abs/2509.13001"
+        }
+      ]
+    },
+    "selected": [
+      {
+        "paper": "2026-said-reproducibility",
+        "label": "Evaluation · ACM TORS 2026",
+        "text": "An analysis of 51 papers from the RecSys Reproducibility Track, covering 2020–2025."
+      },
+      {
+        "paper": "2026-silva-perceptions",
+        "label": "People · ACM TIIS 2026",
+        "text": "When personalized explanations help, and why familiarity matters."
+      },
+      {
+        "paper": "2026-jannach-rs4good",
+        "label": "Social good · ACM TORS 2026",
+        "text": "Where recommender systems can serve society, and how research practice needs to change to get there."
+      }
+    ]
+  },
+  "themes": [
+    {
+      "id": "evaluation",
+      "label": "Evaluation & reproducibility",
+      "name": "Evaluation and reproducibility",
+      "question": "What does an evaluation result allow us to conclude?",
+      "short": "Evaluation methods, experimental choices and reproducibility in recommender-system research.",
+      "prose": "Evaluation depends on datasets, sampling, tuning and software as well as algorithms. I study how these choices shape comparisons and what evidence supports a reported improvement. This work spans reproducible benchmarking with RiVal, audits of experimental frameworks, and methods for interpreting partial or conflicting reproduction results.",
+      "papers": [
+        {
+          "paper": "2026-said-reproducibility",
+          "note": "Analyses 51 papers from the RecSys Reproducibility Track to examine how reproducibility is put into practice."
+        },
+        {
+          "paper": "2025-berling-defaults",
+          "note": "Examines how hidden framework defaults affect tuning and experimental results."
+        },
+        {
+          "paper": "2026-pereira-sampling",
+          "note": "Examines how sampling and exposure bias affect the reliability of offline comparisons between recommendation models."
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "label": "People & personalization",
+      "name": "People and personalization",
+      "question": "What do people need from personalized systems?",
+      "short": "Human preferences, interaction and trust in personalized systems.",
+      "prose": "I study how preferences change over time and how people understand and trust personalized systems. Through studies of music listening, explanations and conversational agents, I examine when personalization helps, how context shapes its value, and how trust develops through use.",
+      "papers": [
+        {
+          "paper": "2025-golubovikj-soundtracks",
+          "note": "Tracks differences in musical preferences and listening behaviour across ages."
+        },
+        {
+          "paper": "2026-silva-perceptions",
+          "note": "Examines when personalized explanations help, including the role of familiarity with recommended items."
+        },
+        {
+          "paper": "2026-landerberg-trust",
+          "note": "Studies how trust develops through repeated interactions with a social chatbot."
+        }
+      ]
+    },
+    {
+      "id": "sustainability",
+      "label": "Sustainability & responsibility",
+      "name": "Sustainability and responsibility",
+      "question": "What should count as a cost or benefit of personalization?",
+      "short": "Energy use, carbon emissions and the societal consequences of personalization.",
+      "prose": "I examine the energy use and carbon footprint of recommender-system research and contribute measurement tools such as EMERS. I also study wider consequences: how personalization can encourage consumption, whose interests systems serve, and how people understand fairness criteria. These questions connect environmental measurement with system design and evaluation.",
+      "papers": [
+        {
+          "paper": "2024-vente-clicks",
+          "note": "Estimates the environmental footprint of representative recommender-system experiments."
+        },
+        {
+          "paper": "2026-said-personalization",
+          "note": "Examines conflicts between personalization objectives and wider environmental and societal effects."
+        },
+        {
+          "paper": "2024-kecki-fairness",
+          "note": "Investigates public understanding of fairness metrics in healthcare recommendation scenarios."
+        }
+      ]
+    }
+  ],
+  "projects": [
+    "GreenEDU: A Unified Toolkit for Carbon-Aware Digital Education · EUTOPIA",
+    "Sustainable, Personalized, and Explainable AI · EUTOPIA",
+    "Ethical Recommendations and Responsibility in AI-driven Media · Riksbankens Jubileumsfond"
+  ],
+  "talks": {
+    "speakerProfile": "https://speakers.acm.org/speakers/said_21322"
+  },
+  "media": {
+    "comment": "I comment on recommender systems and personalization, how algorithms shape what people see and hear, responsible and sustainable AI, and research integrity in academic publishing."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "title": "RiVal: A New Benchmarking Toolkit for Recommender Systems",
+  "authors": [
+    "alan",
+    "Alejandro Bellogín"
+  ],
+  "date": "2014-10-01",
+  "publication_types": [
+    "article-journal"
+  ],
+  "publication": "*ERCIM News*",
+  "abstract": "RiVal is a newly released toolkit, developed during two ERCIM fellowships at Centrum Wiskunde & Informatica (CWI), for transparent and objective benchmarking of recommender systems software such as Apache Mahout, LensKit and MyMediaLite. This will ensure that robust and comparable assessments of their recommendation quality can be made.",
+  "links": [
+    {
+      "name": "URL",
+      "url": "https://ercim-news.ercim.eu/en99/special/rival-a-new-benchmarking-toolkit-for-recommender-systems"
+    }
+  ]
+}

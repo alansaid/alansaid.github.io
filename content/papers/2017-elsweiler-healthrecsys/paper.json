@@ -1,0 +1,20 @@
+{
+  "title": "Second workshop on health recommender systems (HealthRecSys 2017)",
+  "authors": [
+    "David Elsweiler",
+    "Santiago Hors-Fraile",
+    "Bernd Ludwig",
+    "alan",
+    "Hanna Schäfer",
+    "Christoph Trattner",
+    "Helma Torkamaan",
+    "André Calero Valdez"
+  ],
+  "date": "2017-01-01",
+  "publication_types": [
+    "paper-conference"
+  ],
+  "publication": "*RecSys 2017 - Proceedings of the 11th ACM Conference on Recommender Systems*",
+  "doi": "10.1145/3109859.3109955",
+  "abstract": "The 2017 Workshop on Health Recommender Systems was held in conjunction with the 2017 ACM Conference on Recommender Systems in Como, Italy. Following the fists workshop in 2016, the focus of this workshop was on enhancing the results of the first workshop by elaborating discussions on the topics, attracting scientist from other domains, finding cross-domain collaboration, and establishing shared infrastructures."
+}

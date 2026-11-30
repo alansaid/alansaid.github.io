@@ -1,0 +1,20 @@
+{
+  "title": "Recommender systems challenge 2012",
+  "authors": [
+    "Nikos Manouselis",
+    "Jannis Hermanns",
+    "alan",
+    "Benjamin Kille",
+    "Domonkos Tikk",
+    "Hendrik Drachsler",
+    "Katrien Verbert",
+    "Kris Jack"
+  ],
+  "date": "2012-01-01",
+  "publication_types": [
+    "paper-conference"
+  ],
+  "publication": "*RecSys'12 - Proceedings of the 6th ACM Conference on Recommender Systems*",
+  "doi": "10.1145/2365952.2366043",
+  "abstract": "The Recommender System Challenge 2012 invited participants to work on two tracks with real-world datasets and to submit their contributions that would be related to specific problem contexts. First of all, it asked participants to develop new algorithms and to compare them to other algorithms in given settings; in addition, it asked participants to explore with new recommendation methods, services, as well as added-value services related to recommendation. Copyright © 2012 by the Association for Computing Machinery, Inc. (ACM)."
+}

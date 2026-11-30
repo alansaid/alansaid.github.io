@@ -1,0 +1,22 @@
+{
+  "title": "EMERS: Energy Meter for Recommender Systems",
+  "authors": [
+    "Lukas Wegmeth",
+    "Tobias Vente",
+    "alan",
+    "Joeran Beel"
+  ],
+  "date": "2024-09-05",
+  "publication_types": [
+    "paper-conference"
+  ],
+  "publication": "*Proceedings of the first Workshop on Recommender Systems for Sustainability and Social Good*",
+  "abstract": "Due to recent advancements in machine learning, recommender systems use increasingly more energy for training, evaluation, and deployment. However, the recommender systems community often does not report the energy consumption of their experiments. In today's research landscape, no tools exist to easily measure the energy consumption of recommender systems experiments. To bridge this gap, we introduce EMERS, the first software library that simplifies measuring, monitoring, recording, and sharing the energy consumption of recommender systems experiments. EMERS measures energy consumption with smart power plugs and offers a user interface to monitor and compare the energy consumption of recommender systems experiments. Thereby, EMERS improves sustainability awareness and simplifies self-reporting energy consumption for recommender systems practitioners and researchers.",
+  "links": [
+    {
+      "name": "Preprint",
+      "url": "https://arxiv.org/abs/2409.15060"
+    }
+  ],
+  "doi": "10.1007/978-3-031-87654-7_8"
+}

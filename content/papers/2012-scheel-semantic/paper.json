@@ -1,0 +1,15 @@
+{
+  "title": "Semantic preference retrieval for querying knowledge bases",
+  "authors": [
+    "Christian Scheel",
+    "alan",
+    "Sahin Albayrak"
+  ],
+  "date": "2012-01-01",
+  "publication_types": [
+    "paper-conference"
+  ],
+  "publication": "*Joint International Workshop on Entity-Oriented and Semantic Search*",
+  "doi": "10.1145/2379307.2379313",
+  "abstract": "This work deals with the problem of automatically creating semantic queries for knowledge bases from preference feedback. Semantic knowledge bases are a good source for retrieving entities for item recommendation. We show that preference decisions are not only based on entities, but also on their corresponding predicate-object relations. By extracting the weights from trained preference models, the weighted predicate-object relations can be stored to a user model. The objective is to use such prototype entities in a general user model to formulate semantic queries for recommendation retrieval."
+}

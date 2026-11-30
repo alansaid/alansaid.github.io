@@ -1,0 +1,16 @@
+{
+  "title": "Challenge on context-aware movie recommendation",
+  "authors": [
+    "alan",
+    "Shlomo Berkovsky",
+    "Ernesto William De Luca",
+    "Jannis Hermanns"
+  ],
+  "date": "2011-10-01",
+  "publication_types": [
+    "paper-conference"
+  ],
+  "publication": "*Proceedings of the fifth ACM conference on Recommender systems - RecSys '11*",
+  "doi": "10.1145/2043932.2044015",
+  "abstract": "This paper provides an overview of CAMRa2011, the second edition of the Challenge on Context-Aware Movie Recommendation. The challenge attracted a large number of participants to work on the challenge tracks, which this time focused on group related recommendation aspects."
+}

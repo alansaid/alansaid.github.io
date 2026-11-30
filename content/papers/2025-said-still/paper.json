@@ -1,0 +1,20 @@
+{
+  "title": "We're Still Doing It (All) Wrong: Recommender Systems, Fifteen Years Later",
+  "authors": [
+    "alan",
+    "Maria Soledad Pera",
+    "Michael D. Ekstrand"
+  ],
+  "date": "2025-09-25",
+  "publication_types": [
+    "paper-conference"
+  ],
+  "publication": "Proceedings of the Workshop Beyond Algorithms: Reclaiming the Interdisciplinary Roots of Recommender Systems",
+  "abstract": "In 2011, Xavier Amatriain sounded the alarm: recommender systems research was 'doing it all wrong' [1]. His critique, rooted in statistical misinterpretation and methodological shortcuts, remains as relevant today as it was then. But rather than correcting course, we added new layers of sophistication on top of the same broken foundations. This paper revisits Amatriain's diagnosis and argues that many of the conceptual, epistemological, and infrastructural failures he identified still persist, in more subtle or systemic forms. Drawing on recent work in reproducibility, evaluation methodology, environmental impact, and participatory design, we showcase how the field's accelerating complexity has outpaced its introspection. We highlight ongoing community-led initiatives that attempt to shift the paradigm, including workshops, evaluation frameworks, and calls for value-sensitive and participatory research. At the same time, we contend that meaningful change will require not only new metrics or better tooling, but a fundamental reframing of what recommender systems research is for, who it serves, and how knowledge is produced and validated. Our call is not just for technical reform, but for a recommender systems research agenda grounded in epistemic humility, human impact, and sustainable practice.",
+  "links": [
+    {
+      "name": "Preprint",
+      "url": "https://arxiv.org/abs/2509.09414"
+    }
+  ]
+}

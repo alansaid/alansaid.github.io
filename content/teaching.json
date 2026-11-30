@@ -1,0 +1,474 @@
+{
+  "updated": "2026-11-29",
+  "programme": {
+    "title": "Human-Centered Artificial Intelligence",
+    "role": "I led the development of the MSc programme in Human-Centered Artificial Intelligence at the University of Gothenburg.",
+    "description": "The programme connects AI with individual, social and ethical questions. It brings together human–computer interaction, information systems, cognitive science and data science, with research-based projects and opportunities to work with industry and the public sector.",
+    "credits": 120,
+    "language": "English",
+    "url": "https://www.gu.se/en/study-gothenburg/human-centered-artificial-intelligence-masters-programme-t2hai"
+  },
+  "courses": [
+    {
+      "code": "TIA420",
+      "title": "Project in Human-centered AI",
+      "level": "Master’s",
+      "roles": [
+        "Development",
+        "Coordination",
+        "Lecturing",
+        "Examination"
+      ],
+      "featured": true,
+      "credits": 7.5,
+      "description": "An academic or industry-related project in human-centered AI, connecting independent investigation with implementation, evaluation and communication.",
+      "url": "https://www.gu.se/en/study-gothenburg/project-in-human-centered-ai-tia420/syllabus/3a93a4ba-2343-11ef-b10b-da55b44e4fba",
+      "linkLabel": "Course syllabus"
+    },
+    {
+      "code": "TIA415",
+      "title": "Fairness, Accountability and Transparency in Artificial Intelligence",
+      "level": "Master’s",
+      "roles": [
+        "Lecturing"
+      ],
+      "credits": 15,
+      "description": "Ethical and social implications of AI, regulation and principles, and methods for examining policy and requirements.",
+      "url": "https://www.gu.se/en/study-gothenburg/fairness-accountability-and-transparency-in-artificial-intelligence-tia415/reading-list/b0890fc2-e563-11ef-b4a4-d64d95174dcd",
+      "linkLabel": "Reading list"
+    },
+    {
+      "code": "TIA400",
+      "title": "Introduction to Human-centered AI",
+      "level": "Master’s",
+      "roles": [
+        "Development",
+        "Lecturing"
+      ]
+    },
+    {
+      "code": "TIA125",
+      "title": "Data and Society",
+      "level": "Master’s",
+      "roles": [
+        "Lecturing"
+      ],
+      "featured": true,
+      "credits": 7.5,
+      "description": "How data is produced, interpreted and used, and how those choices connect to evidence, knowledge and inequalities in society.",
+      "url": "https://www.gu.se/en/study-gothenburg/data-and-society-tia125",
+      "linkLabel": "Course overview"
+    },
+    {
+      "code": "TIG233",
+      "title": "Artificial Intelligence and Information Systems",
+      "level": "Bachelor’s",
+      "roles": [
+        "Development",
+        "Coordination",
+        "Lecturing",
+        "Examination"
+      ],
+      "featured": true,
+      "credits": 7.5,
+      "description": "AI and machine learning from an information systems perspective, combining practical methods with questions about data quality, responsibility and organizational use.",
+      "url": "https://www.gu.se/syllabus/9322c3f9-d1aa-11f0-9b8f-d35fcfa64579",
+      "linkLabel": "Course syllabus"
+    },
+    {
+      "code": "TIG127",
+      "title": "Artificiell intelligens: Maskininlärning",
+      "level": "Bachelor’s",
+      "programme": "Cognitive Science",
+      "roles": [
+        "Development",
+        "Coordination",
+        "Lecturing",
+        "Examination"
+      ]
+    },
+    {
+      "code": "TIG330",
+      "title": "Design & AI",
+      "level": "Bachelor’s",
+      "roles": [
+        "Lecturing"
+      ]
+    },
+    {
+      "code": "TIG150",
+      "title": "Research Foundations in the Digitalization of Society",
+      "level": "Bachelor’s",
+      "roles": [
+        "Development",
+        "Coordination",
+        "Lecturing",
+        "Examination"
+      ]
+    },
+    {
+      "code": "TIG140",
+      "title": "Research Frontiers in the Digitalization of Society",
+      "level": "Bachelor’s",
+      "roles": [
+        "Development",
+        "Coordination",
+        "Lecturing"
+      ]
+    },
+    {
+      "code": "TIG226",
+      "title": "Data-driven Organizational Development",
+      "level": "Bachelor’s",
+      "roles": [
+        "Lecturing"
+      ]
+    },
+    {
+      "code": "TIG325",
+      "title": "Digital Platforms for Lifelong Learning",
+      "level": "Bachelor’s",
+      "roles": [
+        "Development",
+        "Coordination",
+        "Lecturing",
+        "Examination"
+      ]
+    },
+    {
+      "code": "TIA069",
+      "title": "Thesis in Communication",
+      "level": "Master’s",
+      "roles": [
+        "Supervision"
+      ]
+    },
+    {
+      "code": "TIG120",
+      "title": "Thesis in Cognitive Science",
+      "level": "Bachelor’s",
+      "roles": [
+        "Supervision"
+      ]
+    },
+    {
+      "code": "TIG113",
+      "title": "Big Data Analytics and the Future of Decision Making",
+      "level": "Bachelor’s",
+      "roles": [
+        "Examination"
+      ]
+    },
+    {
+      "code": "TIG059",
+      "title": "System Development Project",
+      "level": "Bachelor’s",
+      "roles": [
+        "Development",
+        "Coordination",
+        "Lecturing",
+        "Examination"
+      ]
+    },
+    {
+      "code": "TIG119",
+      "title": "The Cognition of Influence in the Digital Society",
+      "level": "Bachelor’s",
+      "roles": [
+        "Development",
+        "Lecturing"
+      ],
+      "featured": true,
+      "credits": 7.5,
+      "description": "How psychological, social and rhetorical factors shape opinions and choices, how digital tools and data analysis can influence them, and where nudging turns into manipulation.",
+      "url": "https://kursplaner.gu.se/pdf/kurs/en/TIG119",
+      "linkLabel": "Course syllabus"
+    },
+    {
+      "code": "TIG163",
+      "title": "Decision Support Systems",
+      "level": "Bachelor’s",
+      "roles": [
+        "Lecturing"
+      ]
+    },
+    {
+      "code": "TIG067",
+      "title": "Thesis in Information Systems",
+      "level": "Bachelor’s",
+      "roles": [
+        "Supervision"
+      ]
+    },
+    {
+      "code": "TIA019",
+      "title": "Thesis in Informatics",
+      "level": "Master’s",
+      "roles": [
+        "Supervision"
+      ]
+    },
+    {
+      "code": "TIA013",
+      "title": "Organizing for Digital Transformation",
+      "level": "Master’s",
+      "roles": [
+        "Lecturing"
+      ]
+    }
+  ],
+  "theses": [
+    {
+      "id": "savva-llvm",
+      "title": "Negotiating AI in Open Source Software Communities: A Case Study of the LLVM Project",
+      "students": [
+        "Maria Savva"
+      ],
+      "year": 2026,
+      "level": "Master’s thesis",
+      "summary": "Examines how the LLVM community negotiates AI tool policy, with attention to learning, accountability, reviewer protection and disclosure.",
+      "url": "https://hdl.handle.net/2077/92456",
+      "pdf": "https://gupea.ub.gu.se/bitstreams/ad9b523e-f6d5-4dc2-b632-64f9734484cf/download",
+      "programme": "Communication"
+    },
+    {
+      "id": "kristiansson-berg-lundborg-autonomy",
+      "title": "Du kanske också gillar… En studie om autonomi och transparens i rekommendationssystem",
+      "students": [
+        "Felicia Kristiansson Berg",
+        "Linn Lundborg"
+      ],
+      "year": 2026,
+      "level": "Bachelor’s thesis",
+      "language": "Swedish",
+      "summary": "Studies how transparency and user-control features in a simulated streaming service relate to perceived autonomy, trust and choice.",
+      "url": "https://hdl.handle.net/2077/92419",
+      "pdf": "https://gupea.ub.gu.se/bitstreams/65b06685-c3ad-493e-a2d8-24c16c53800a/download",
+      "programme": "Cognitive Science"
+    },
+    {
+      "id": "stoltz-discount-signals",
+      "title": "Is It Really a Deal? Discount Signals and Consumer Trust in Online Price Communication: A Case Study of Amazon.se",
+      "students": [
+        "Tea Stoltz"
+      ],
+      "year": 2026,
+      "level": "Master’s thesis",
+      "programme": "Communication",
+      "summary": "A semiotic analysis of 25 Amazon.se product pages and interviews with 17 shoppers on how discounts, ratings and other cues shape perceived value, fairness and trust."
+    },
+    {
+      "id": "mathiesen-ubillus-medic-investment",
+      "title": "Människa vs AI: Skillnader i upplevd tillit och förståelse vid investeringsbeslut",
+      "students": [
+        "Alexandra Mathiesen",
+        "Olivia Ubillus Medic"
+      ],
+      "year": 2026,
+      "level": "Bachelor’s thesis",
+      "programme": "Cognitive Science",
+      "language": "Swedish",
+      "summary": "A study with 87 participants comparing investment recommendations from a human expert and an algorithm, finding a clear preference for the human despite the algorithm’s higher returns."
+    },
+    {
+      "id": "grafweg-affective-coaching",
+      "title": "When the Algorithm Reads the Room: A User-Centered Evaluation of Affective AI Coaching Feedback",
+      "students": [
+        "Leonie Katharina Grafweg"
+      ],
+      "year": 2026,
+      "level": "Master’s thesis",
+      "programme": "Human-Centered Artificial Intelligence",
+      "summary": "A between-subjects experiment on whether structuring affective AI coaching feedback around a coaching framework changes how effective, acceptable and ethically concerning users find it."
+    },
+    {
+      "id": "lindvall-bookambience",
+      "title": "BookAmbience: Designing and Evaluating Adaptive AI-Generated Music for Narrative Reading",
+      "students": [
+        "Samuel Lindvall"
+      ],
+      "year": 2026,
+      "level": "Master’s thesis",
+      "programme": "Human-Centered Artificial Intelligence",
+      "summary": "Builds and evaluates a system that generates ambient music adapting to the narrative as people read, finding that responsiveness adds atmosphere but can also distract."
+    },
+    {
+      "id": "weilenmann-wilkenson-chatgpt-trust",
+      "title": "Exploring Trust Factors in ChatGPT as a Support Tool: A Qualitative Study of Higher Education Students’ Experiences",
+      "students": [
+        "Louise Weilenmann",
+        "Emma Wilkenson"
+      ],
+      "year": 2025,
+      "level": "Master’s thesis",
+      "programme": "Communication",
+      "summary": "Interviews with 13 students on how they experience ChatGPT’s ability, benevolence, integrity and risk, finding that trust is co-constructed through their own reflective use."
+    },
+    {
+      "id": "hardner-ozaras-internal-communication",
+      "title": "Internal Communication Professionals’ Perspectives on AI Usage and Implementation: Exploring the Tension Between Efficiency and Authenticity",
+      "students": [
+        "Olivia Härdner",
+        "Sofie Özaras"
+      ],
+      "year": 2025,
+      "level": "Master’s thesis",
+      "programme": "Communication",
+      "summary": "Interviews with internal communication professionals in Europe on how they weigh the efficiency of AI against the authenticity of their messages."
+    },
+    {
+      "id": "landerberg-flatmo-my-ai",
+      "title": "Meet Snapchat’s My AI: A Qualitative Survey Study on Trust in Human-Chatbot Interaction",
+      "students": [
+        "Annie Landerberg",
+        "Kari Flatmo"
+      ],
+      "year": 2024,
+      "level": "Master’s thesis",
+      "programme": "Communication",
+      "summary": "A four-week study with 27 young adults on what builds and erodes trust in Snapchat’s My AI, from answer quality and human-likeness to privacy and the platform itself.",
+      "paper": "2026-landerberg-trust",
+      "paperVenue": "ACM UMAP 2026",
+      "selected": true
+    },
+    {
+      "id": "berling-svahn-hyperparameters",
+      "title": "Beyond Metrics: Unveiling the impact of hyperparameter search strategies on recommender system evaluation",
+      "students": [
+        "Hannah Berling",
+        "Robin Svahn"
+      ],
+      "year": 2024,
+      "level": "Bachelor’s thesis",
+      "programme": "Cognitive Science",
+      "summary": "Compares grid search, random search and Bayesian optimization in RecBole across six recommendation models, weighing the gains of each strategy against its cost.",
+      "paper": "2025-berling-defaults",
+      "paperVenue": "ACM RecSys 2025",
+      "selected": true
+    },
+    {
+      "id": "hellgren-ahmad-explanations",
+      "title": "Explaining Movie Recommendations Using Feature-Based Explanations",
+      "students": [
+        "Jonas Hellgren",
+        "Juan Ahmad"
+      ],
+      "year": 2024,
+      "level": "Bachelor’s thesis",
+      "programme": "Cognitive Science",
+      "summary": "An online study with 140 participants comparing one-sided and two-sided feature-based explanations of movie recommendations for trust, transparency, effectiveness and satisfaction.",
+      "paper": "2025-ahmad-good",
+      "paperVenue": "ACM UMAP Adjunct 2025"
+    },
+    {
+      "id": "ljungstrom-wissmann-generation-z",
+      "title": "Winning the War of Talent for Generation Z: An Investigation of Gender-Based Differences in Work Values and Employer Attractiveness",
+      "students": [
+        "Annika Stina Ljungström",
+        "Fiona Wißmann"
+      ],
+      "year": 2023,
+      "level": "Master’s thesis",
+      "programme": "Communication",
+      "summary": "A survey of 197 young Europeans on which work values make employers attractive to Generation Z, and how this differs by gender."
+    },
+    {
+      "id": "bikbulatova-music-trust",
+      "title": "Why do they recommend jazz to me? A qualitative study exploring how trust is established in music recommender systems",
+      "students": [
+        "Asya Bikbulatova"
+      ],
+      "year": 2023,
+      "level": "Master’s thesis",
+      "programme": "Communication",
+      "summary": "Interviews with Spotify Premium users on how accuracy, transparency, explanations and control shape trust in recommended playlists."
+    },
+    {
+      "id": "kecki-fairness",
+      "title": "Assessing Public Opinion on Algorithmic Fairness: Reviewing Practical Challenges and the Role of Contextual Factors",
+      "students": [
+        "Veronica Kecki"
+      ],
+      "year": 2022,
+      "repositoryDate": "2023-02-01",
+      "level": "Master’s thesis",
+      "programme": "Digital Leadership",
+      "summary": "Investigates how people interpret algorithmic fairness criteria and how context and public understanding shape their responses.",
+      "url": "https://hdl.handle.net/2077/74710",
+      "pdf": "https://gupea.ub.gu.se/bitstreams/4b1c3178-f3ba-423a-9e3a-a3011f6570f2/download",
+      "paper": "2024-kecki-fairness",
+      "paperVenue": "ACM RecSys 2024",
+      "selected": true
+    },
+    {
+      "id": "tykesson-lundstrom-serendipity",
+      "title": "The Quest for Digital Serendipity: The role of recommender systems in finding the unexpected yet relevant",
+      "students": [
+        "Dorian Avillus Tykesson",
+        "Filip Robert Lundström"
+      ],
+      "year": 2022,
+      "level": "Bachelor’s thesis",
+      "programme": "Cognitive Science",
+      "summary": "A literature review of 94 articles on how diversity, transparency and exploration can make recommendations serendipitous, and the challenges of measuring it."
+    },
+    {
+      "id": "saxborn-pan-zalando",
+      "title": "Trust Building Among Consumers Through the Use of Recommender Systems in Fashion E-commerce Companies: A Case Study of Zalando",
+      "students": [
+        "Maria Saxborn",
+        "Yuechen Pan"
+      ],
+      "year": 2022,
+      "level": "Master’s thesis",
+      "programme": "Communication",
+      "summary": "Adapts the Trust Building Model to recommender systems, using interviews with Zalando customers to test which factors build trust in fashion recommendations.",
+      "paper": "2024-saxborn-trust",
+      "paperVenue": "ACM CHIIR 2024",
+      "selected": true
+    },
+    {
+      "id": "angwald-areskoug-autonomy",
+      "title": "Prediction Accuracy and Autonomy: Assessing How Recommender Systems Objectives Can Align with User Autonomy",
+      "students": [
+        "Anton Angwald",
+        "Kalle Areskoug"
+      ],
+      "year": 2021,
+      "level": "Bachelor’s thesis",
+      "summary": "Connects recommender-system objectives with user autonomy and proposes ways to better align YouTube recommendations with users’ intentions.",
+      "url": "http://hdl.handle.net/2077/70141",
+      "paper": "2021-angwald-prediction",
+      "paperVenue": "PERSPECTIVES 2021",
+      "paperPdf": "https://ceur-ws.org/Vol-2955/paper6.pdf",
+      "pdf": "https://gupea.ub.gu.se/bitstreams/2847878c-9e83-4674-9b81-0f45159af2b4/download",
+      "programme": "Cognitive Science"
+    },
+    {
+      "id": "nyberg-ridderstrale-ratings",
+      "title": "Påverkan av betygsatta produkter i rekommendationssystem: En empirisk studie om ökad medvetenhet vid bedömning av systemets trovärdighet",
+      "students": [
+        "Julia Nyberg",
+        "Madeleine Ridderstråle"
+      ],
+      "year": 2021,
+      "level": "Bachelor’s thesis",
+      "language": "Swedish",
+      "summary": "Examines whether informing people about rating bias changes how trustworthy they perceive recommendations to be.",
+      "url": "https://hdl.handle.net/2077/70174",
+      "pdf": "https://gupea.ub.gu.se/bitstreams/300ecbdc-4a0b-49e8-aa32-46d90633c166/download"
+    },
+    {
+      "id": "brander-lyngfelt-recruitment",
+      "title": "Artificial Intelligence in Recruitment: A qualitative study on AI in recruitment in relation to accuracy, bias and fairness",
+      "students": [
+        "Johan Brander",
+        "Hector Lyngfelt"
+      ],
+      "year": 2021,
+      "level": "Bachelor’s thesis",
+      "programme": "Informatics",
+      "summary": "Interviews with recruiters and a literature review on how accuracy relates to bias and fairness when AI is used in recruitment."
+    }
+  ]
+}

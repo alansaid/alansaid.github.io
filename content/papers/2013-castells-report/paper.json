@@ -1,0 +1,16 @@
+{
+  "title": "Report on the SIGIR 2013 workshop on benchmarking adaptive retrieval and recommender",
+  "authors": [
+    "Pablo Castells",
+    "Frank Hopfgartner",
+    "alan",
+    "Mounia Lalmas"
+  ],
+  "date": "2013-01-01",
+  "publication_types": [
+    "article-journal"
+  ],
+  "publication": "*ACM SIGIR Forum*",
+  "doi": "10.1145/2568388.2568398",
+  "abstract": "In recent years, immense progress has been made in the development of recommendation, retrieval, and personalisation techniques. The evaluation of these systems is still based on traditional information retrieval and statistics metrics, e.g., precision, recall and/or RMSE, often not taking the use-case and situation of the actual system into consideration. However, the rapid evolution of recommender and adaptive IR systems in both their goals and their bapplication domains foster the need for new evaluation methodologies and environments. In the Workshop on Benchmarking Adaptive Retrieval and Recommender Systems, we aimed to provide a platform for discussions on novel evaluation and benchmarking approaches."
+}

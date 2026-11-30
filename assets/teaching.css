@@ -1,0 +1,101 @@
+.teaching-head { max-width: 1050px; }
+.teaching-page > .topic-nav { margin-bottom: 40px; }
+.programme-feature { display: grid; grid-template-columns: 1.5fr 1fr; gap: 70px; background: var(--soft); border: 1px solid var(--line); border-radius: var(--radius); padding: 44px; margin-bottom: 72px; scroll-margin-top: 120px; }
+.programme-feature h2 { font-size: clamp(2rem, 3vw, 2.75rem); margin: 20px 0 24px; }
+.programme-feature p { font-size: .96rem; color: var(--muted); }
+.programme-feature .programme-lead { font-size: 1.07rem; color: var(--ink); margin-bottom: 17px; }
+.programme-feature .text-link { margin-top: 24px; }
+.programme-facts { align-self: stretch; display: flex; flex-direction: column; justify-content: center; border-left: 1px solid var(--control-border); padding-left: 44px; }
+.programme-credits { display: block; color: var(--accent-text); font-size: 5.3rem; font-weight: 400; letter-spacing: -.065em; line-height: 1.1; margin: 14px 0 12px; }
+.programme-credits > span { font-size: 1.1rem; letter-spacing: 0; margin-left: 12px; }
+.programme-facts p { font-size: .9rem; }
+.programme-disciplines { display: flex; flex-direction: column; gap: 8px; margin-top: 28px; font-size: .88rem; color: var(--ink); }
+.teaching-section { padding: 54px 0 65px; border-top: 1px solid var(--line); scroll-margin-top: 120px; }
+.teaching-section .section-top { margin-bottom: 22px; }
+.section-intro { color: var(--muted); max-width: 850px; margin-bottom: 33px; font-size: 1rem; }
+.course-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.course-card { border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; display: flex; align-items: start; flex-direction: column; }
+.course-card .eyebrow { font-size: .75rem; letter-spacing: .08em; }
+.course-card h3 { font-size: 1.55rem; line-height: 1.2; margin: 17px 0 16px; }
+.course-card > p { color: var(--muted); font-size: .94rem; }
+.course-roles { color: var(--ink); font-size: .85rem; margin: auto 0 0; padding-top: 22px; }
+.course-card .text-link { margin-top: 19px; font-size: .85rem; }
+.teaching-history { margin-top: 30px; padding-top: 23px; }
+.teaching-history summary { font-size: 1rem; }
+.history-intro { color: var(--muted); font-size: .92rem; margin-bottom: 22px; }
+.course-history-table { border-collapse: collapse; width: 100%; font-size: .88rem; text-align: left; table-layout: fixed; }
+.course-history-table thead th { font-size: .8rem; font-weight: 500; padding: 14px 14px 14px 0; color: var(--muted); border-bottom: 1px solid var(--control-border); }
+.course-history-table thead th:nth-child(1) { width: 49%; }
+.course-history-table thead th:nth-child(2) { width: 15%; }
+.course-history-table thead th:nth-child(3) { width: 36%; }
+.thesis-history-table thead th:nth-child(1) { width: 66%; }
+.thesis-history-table thead th:nth-child(2) { width: 24%; }
+.thesis-history-table thead th:nth-child(3) { width: 10%; }
+.thesis-history-table tbody th a { text-decoration: none; border-bottom: 1px solid #a2b29f; }
+.thesis-history-students { display: block; color: var(--muted); font-size: .84rem; margin-top: 5px; }
+.thesis-history-paper { display: block; font-size: .84rem; margin-top: 5px; color: var(--muted); }
+.thesis-history-paper a { border-bottom: 0; text-decoration: underline; text-underline-offset: 3px; }
+.thesis-history-table tbody tr:target { background: var(--soft); }
+.course-history-table tbody th, .course-history-table tbody td { padding: 17px 20px 17px 0; border-bottom: 1px solid var(--line); vertical-align: top; font-weight: 400; }
+.course-history-table tbody td { color: var(--muted); }
+.course-code { display: block; color: var(--muted); font-size: .77rem; margin-bottom: 5px; }
+.thesis-entry { display: grid; grid-template-columns: 1fr 2.1fr; gap: 55px; padding: 31px 0; border-top: 1px solid var(--line); scroll-margin-top: 120px; }
+.thesis-student .eyebrow { font-size: .72rem; letter-spacing: .07em; }
+.thesis-student h3 { margin-top: 12px; font-size: 1.22rem; letter-spacing: -.025em; line-height: 1.4; }
+.thesis-student p { color: var(--muted); font-size: .84rem; margin-top: 7px; }
+.thesis-content > h3 { font-size: 1.35rem; letter-spacing: -.025em; line-height: 1.35; }
+.thesis-content > p { color: var(--muted); margin-top: 13px; font-size: .95rem; }
+.thesis-outcome { border-left: 2px solid var(--accent-text); padding-left: 17px; margin-top: 24px; }
+.thesis-outcome .eyebrow { font-size: .71rem; letter-spacing: .07em; margin-bottom: 7px; }
+.thesis-outcome > a { display: block; text-decoration: none; line-height: 1.45; font-size: 1rem; }
+.thesis-outcome > .thesis-paper-pdf { font-size: .82rem; margin-top: 10px; text-decoration: underline; }
+.supervision-section { display: grid; grid-template-columns: 1fr 1.5fr; gap: 80px; }
+.supervision-section h2 { font-size: 2.7rem; margin-top: 20px; }
+.supervision-section > div > p { color: var(--muted); font-size: 1rem; }
+.supervision-section .buttons { margin-top: 24px; }
+.supervision-section .phd-recruitment { font-size: .88rem; border-top: 1px solid var(--line); padding-top: 22px; margin-top: 27px; }
+@media (max-width: 1000px) {
+  .programme-feature { gap: 35px; padding: 33px; }
+  .programme-facts { padding-left: 30px; }
+  .programme-feature h2 { font-size: 2rem; }
+  .course-card { padding: 24px; }
+  .thesis-entry { gap: 35px; }
+  .supervision-section { gap: 45px; }
+}
+@media (max-width: 680px) {
+  .teaching-page > .topic-nav { margin-bottom: 30px; }
+  .programme-feature { grid-template-columns: 1fr; gap: 28px; padding: 25px; margin-bottom: 45px; }
+  .programme-feature h2 { font-size: 2rem; }
+  .programme-feature .eyebrow { font-size: .7rem; }
+  .programme-feature .programme-lead { font-size: 1rem; }
+  .programme-feature p { font-size: .93rem; }
+  .programme-facts { border-left: 0; border-top: 1px solid var(--control-border); padding: 25px 0 0; }
+  .programme-credits { font-size: 4.1rem; margin: 10px 0 8px; }
+  .programme-disciplines { gap: 6px; margin-top: 21px; }
+  .teaching-section { padding: 37px 0 45px; }
+  .course-grid { grid-template-columns: 1fr; }
+  .course-card { padding: 23px; }
+  .course-card h3 { font-size: 1.45rem; }
+  .course-card .eyebrow { font-size: .71rem; }
+  .course-history-table { font-size: .88rem; }
+  .course-history-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .course-history-table tbody tr { display: grid; grid-template-columns: 1fr; border-bottom: 1px solid var(--line); padding: 18px 0; }
+  .course-history-table tbody th, .course-history-table tbody td { display: block; padding: 0; border: 0; }
+  .course-history-table tbody td { margin-top: 7px; }
+  .thesis-entry { grid-template-columns: 1fr; gap: 18px; padding: 27px 0; }
+  .thesis-student h3 { font-size: 1.19rem; margin-top: 8px; }
+  .thesis-content > h3 { font-size: 1.26rem; }
+  .thesis-content > p { font-size: .93rem; }
+  .supervision-section { grid-template-columns: 1fr; gap: 27px; }
+  .supervision-section h2 { font-size: 2.3rem; margin-top: 15px; }
+}
+@media print {
+  .programme-feature, .course-card, .thesis-entry { break-inside: avoid; }
+  .programme-feature { margin-bottom: 30px; }
+  .teaching-section { padding-block: 25px; }
+}
+.teaching-page .eyebrow { font-size: .8rem; }
+.teaching-page .paper-actions, .course-roles, .course-card .text-link,
+.thesis-student p, .thesis-outcome > .thesis-paper-pdf { font-size: .875rem; }
+.programme-feature > div > p, .course-card > p, .thesis-content > p,
+.history-intro { font-size: 1rem; }

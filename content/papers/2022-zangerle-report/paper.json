@@ -1,0 +1,15 @@
+{
+  "title": "Report on the 1st workshop on the perspectives on the evaluation of recommender systems (PERSPECTIVES 2021) at RecSys 2021",
+  "authors": [
+    "Eva Zangerle",
+    "Christine Bauer",
+    "alan"
+  ],
+  "date": "2022-03-01",
+  "publication_types": [
+    "article-journal"
+  ],
+  "publication": "*ACM SIGIR Forum*",
+  "doi": "10.1145/3527546.3527565",
+  "abstract": "Evaluation is a central step when it comes to developing, optimizing, and deploying recommender systems. The PERSPECTIVES 2021 workshop at the 15th ACM Conference on Recommender Systems brought together academia and industry to critically reflect on the evaluation of recommender systems. The primary goal of the workshop was to capture the current state of evaluation from different, and maybe even diverging or contradictory perspectives. Date: 25 and 30 September 2021. Website: https://perspectives-ws.github.io/2021/."
+}

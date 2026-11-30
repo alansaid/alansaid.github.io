@@ -1,0 +1,16 @@
+{
+  "title": "A month in the life of a production news recommender system",
+  "authors": [
+    "alan",
+    "Jimmy Lin",
+    "Alejandro Bellogín",
+    "Arjen de Vries"
+  ],
+  "date": "2013-11-01",
+  "publication_types": [
+    "paper-conference"
+  ],
+  "publication": "*Proceedings of the 2013 workshop on Living labs for information retrieval evaluation - LivingLab '13*",
+  "doi": "10.1145/2513150.2513159",
+  "abstract": "During the last decade, recommender systems have become a ubiquitous feature in the online world. Research on systems and algorithms in this area has flourished, leading to novel techniques for personalization and recommendation. The evaluation of recommender systems, however, has not seen similar progress"
+}

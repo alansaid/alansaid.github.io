@@ -1,0 +1,24 @@
+{
+  "title": "Eliciting Structures in Data",
+  "authors": [
+    "Anders Holst",
+    "Mohamed-Rafik Bouguelia",
+    "Olof Görnerup",
+    "Sepideh Pashami",
+    "Ahmad Al-Shishtawy",
+    "Göran Falkman",
+    "Alexander Karlsson",
+    "alan",
+    "Juhee Bae",
+    "Sarunas Girdzijauskas",
+    "Slawomir Nowaczyk",
+    "Amira A. Soliman El Hosary"
+  ],
+  "date": "2019-01-01",
+  "publication_types": [
+    "paper-conference"
+  ],
+  "publication": "*Joint Proceedings of the ACM IUI 2019 Workshops*",
+  "abstract": "This paper demonstrates how to explore and visualize different types of structure in data, including clusters, anomalies, causal relations, and higher order relations. The methods are developed with the goal of being as automatic as possible and applicable to massive, streaming, and distributed data. Finally, a decentralized learning scheme is discussed, enabling finding structure in the data without collecting the data centrally.",
+  "url_pdf": "https://ceur-ws.org/Vol-2327/IUI19WS-UIBK-4.pdf"
+}

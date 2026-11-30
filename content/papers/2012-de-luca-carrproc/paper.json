@@ -1,0 +1,16 @@
+{
+  "title": "Proceedings of the 2nd Workshop on Context-Awareness in Retrieval and Recommendation (CaRR '12)",
+  "authors": [
+    "Ernesto William De Luca",
+    "Matthias Böhmer",
+    "alan",
+    "Ed H. Chi"
+  ],
+  "date": "2012-01-01",
+  "publication_types": [
+    "Edited Volume"
+  ],
+  "publication": "*Workshop on Context-awareness in Retrieval and Recommendation (CaRR 2012)*",
+  "doi": "10.1145/2162102",
+  "abstract": "The aim of the second CaRR workshop was to invite the community to a discussion on new, creative ways to handle context-awareness. Furthermore, the workshop aimed at improving the exchange of ideas between different communities involved in research concerning human-computer interaction, machine learning, information retrieval and recommendation. The workshop was intended for researchers working on multidisciplinary tasks who wanted to discuss problems and synergies. The focus of the workshop was on creative and collaborative approaches for context-aware retrieval and recommendation."
+}

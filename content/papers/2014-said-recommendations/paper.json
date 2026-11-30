@@ -1,0 +1,16 @@
+{
+  "title": "Do recommendations matter? News recommendation in real life",
+  "authors": [
+    "alan",
+    "Alejandro Bellogín",
+    "Jimmy Lin",
+    "Arjen P. de Vries"
+  ],
+  "date": "2014-01-01",
+  "publication_types": [
+    "paper-conference"
+  ],
+  "publication": "*Proceedings of the ACM Conference on Computer Supported Cooperative Work, CSCW*",
+  "doi": "10.1145/2556420.2556510",
+  "abstract": "We present a study of how recommendations are received in real life by users across different news domains (traditional online newspapers, hobbyist websites, forums, etc.). Our analysis shows that readers of websites centered around specific topics are generally less likely to interact with recommendations than readers of traditional news websites."
+}

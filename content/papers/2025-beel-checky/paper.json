@@ -1,0 +1,18 @@
+{
+  "title": "Checky, the Paper-Submission Checklist Generator for Authors, Reviewers and LLMs",
+  "authors": [
+    "Joeran Beel",
+    "Bela Gipp",
+    "Dietmar Jannach",
+    "alan",
+    "Lukas Wegmeth",
+    "Tobias Vente"
+  ],
+  "date": "2025-04-03",
+  "publication_types": [
+    "paper-conference"
+  ],
+  "publication": "Advances in Information Retrieval: 47th European Conference on Information Retrieval, *ECIR 2025*",
+  "doi": "10.1007/978-3-031-88720-8_6",
+  "abstract": "Submission checklists have become increasingly prevalent for paper submissions to conferences and journals in machine learning research. These checklists typically focus on the rigor of evaluations. They communicate to authors what the venue expects and aid reviewers in assessing the rigor of the research. The recommender-system community has made its first attempts to adopt such lists, but not as widely and comprehensively as the machine learning community. Therefore, we introduce Checky, a paper-submission checklist generator, archive, and recommender system. Checky is web-based, open source, and features an archive of checklists and a checklist generator with a recommender system. We hope that Checky (a) stimulates a discussion within the recommender systems community about whether and how submission checklists should be implemented and (b) facilitates the creation and management of checklists."
+}

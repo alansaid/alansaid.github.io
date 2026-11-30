@@ -1,0 +1,17 @@
+{
+  "title": "Context-awareness in recommender systems",
+  "authors": [
+    "Gediminas Adomavicius",
+    "Alexander Tuzhilin",
+    "Shlomo Berkovsky",
+    "Ernesto W. De Luca",
+    "alan"
+  ],
+  "date": "2010-09-01",
+  "publication_types": [
+    "paper-conference"
+  ],
+  "publication": "*Proceedings of the fourth ACM conference on Recommender systems - RecSys '10*",
+  "doi": "10.1145/1864708.1864801",
+  "abstract": "CARS and CAMRa were organized under the Context-awareness in Recommendation Systems special event and gathered academic researchers as well as industrial practitioners in a workshop and challenge."
+}

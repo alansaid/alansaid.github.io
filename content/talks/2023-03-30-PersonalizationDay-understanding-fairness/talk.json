@@ -1,0 +1,15 @@
+{
+  "title": "Understanding Fairness Metrics",
+  "event": "Nordic Personalization Day",
+  "event_url": "https://sites.google.com/schibsted.com/personalisationday/home",
+  "location": "VG",
+  "address": {
+    "street": "Akersgata 55",
+    "city": "Oslo",
+    "country": "Norway"
+  },
+  "summary": "Nordic Personalization Day, Oslo, Norway.",
+  "abstract": "Personalization and recommender systems are increasingly being evaluated using a plethod fairness metrics. In this talk, I discuss a number of commonly used fairness metrics and present insights into how users understand fairness in a personalization scenario.",
+  "date": "2023-03-30T13:00:00Z",
+  "language": "English"
+}

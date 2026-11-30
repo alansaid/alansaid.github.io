@@ -1,0 +1,19 @@
+{
+  "title": "Recommender Systems for Social Good: The Role of Accountability and Sustainability",
+  "authors": [
+    "alan"
+  ],
+  "date": "2024-09-05",
+  "publication_types": [
+    "paper-conference"
+  ],
+  "publication": "*Proceedings of the first Workshop on Recommender Systems for Sustainability and Social Good*",
+  "abstract": "This work examines the role of recommender systems in promoting sustainability, social responsibility, and accountability, with a focus on alignment with the United Nations Sustainable Development Goals (SDGs). As recommender systems become increasingly integrated into daily interactions, they must go beyond personalization to support responsible consumption, reduce environmental impact, and foster social good. We explore strategies to mitigate the carbon footprint of recommendation models, ensure fairness, and implement accountability mechanisms. By adopting these approaches, recommender systems can contribute to sustainable and socially beneficial outcomes, aligning technological advancements with the SDGs focused on environmental sustainability and social well-being.",
+  "links": [
+    {
+      "name": "Preprint",
+      "url": "https://arxiv.org/abs/2501.05964"
+    }
+  ],
+  "doi": "10.1007/978-3-031-87654-7_1"
+}

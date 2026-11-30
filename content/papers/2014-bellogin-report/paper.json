@@ -1,0 +1,16 @@
+{
+  "title": "Report on the workshop on reproducibility and replication in recommender systems",
+  "authors": [
+    "Alejandro Bellogín",
+    "Pablo Castells",
+    "alan",
+    "Domonkos Tikk"
+  ],
+  "date": "2014-06-01",
+  "publication_types": [
+    "article-journal"
+  ],
+  "publication": "*ACM SIGIR Forum*",
+  "doi": "10.1145/2641383.2641389",
+  "abstract": "Experiment replication and reproduction are key requirements for empirical research methodology, and an important open issue in the field of Recommender Systems. When an experiment is repeated by a different researcher and exactly the same result is obtained, we can say the experiment has been replicated. When the results are not exactly the same but the conclusions are compatible with the prior ones, we have a reproduction of the experiment. Reproducibility and replication involve recommendation algorithm implementations, experimental protocols, and evaluation metrics. While the problem of reproducibility and replication has been recognized in the Recommender Systems community, the need for a clear solution remains largely unmet, which motivates the main questions addressed in the present workshop."
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Proceedings of the 4th Workshop on Context-Awareness in Retrieval and Recommendation (CaRR '14)",
+  "authors": [
+    "alan",
+    "Ernesto William De Luca",
+    "Daniele Quercia",
+    "Matthias Böhmer"
+  ],
+  "date": "2014-01-01",
+  "publication_types": [
+    "Edited Volume"
+  ],
+  "publication": "*ACM International Conference Proceeding Series*",
+  "doi": "10.1145/2601301",
+  "abstract": "For the fourth time, the CaRR workshop gathered researchers working on context-aware recommendation and retrieval. This was the first time the workshop was organized in conjunction with the European Conference on Information Retrieval, after having been held in conjunction to ACM WSDM and ACM IUI previously. The workshop was intended for researchers working on multidisciplinary tasks that wanted to discuss problems and synergies. The focus of the workshop was on creative and collaborative approaches for context-aware retrieval and recommendation."
+}

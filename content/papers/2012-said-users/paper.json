@@ -1,0 +1,16 @@
+{
+  "title": "Users and noise: The magic barrier of recommender systems",
+  "authors": [
+    "alan",
+    "Brijnesh J. Jain",
+    "Sascha Narr",
+    "Till Plumbaum"
+  ],
+  "date": "2012-01-01",
+  "publication_types": [
+    "paper-conference"
+  ],
+  "publication": "**User Modeling, Adaptation, and Personalization. UMAP 2012**",
+  "doi": "10.1007/978-3-642-31454-4_20",
+  "abstract": "Recommender systems are crucial components of most commercial web sites to keep users satisfied and to increase revenue. Thus, a lot of effort is made to improve recommendation accuracy. But when is the best possible performance of the recommender reached? The magic barrier, refers to some unknown level of prediction accuracy a recommender system can attain. The magic barrier reveals whether there is still room for improving prediction accuracy, or indicates that any further improvement is meaningless. In this work, we present a mathematical characterization of the magic barrier based on the assumption that user ratings are afflicted with inconsistencies - noise. In a case study with a commercial movie recommender, we investigate the inconsistencies of the user ratings and estimate the magic barrier in order to assess the actual quality of the recommender system."
+}

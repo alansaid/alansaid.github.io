@@ -1,0 +1,16 @@
+{
+  "title": "Personalizing tags",
+  "authors": [
+    "alan",
+    "Benjamin Kille",
+    "Ernesto W. De Luca",
+    "Sahin Albayrak"
+  ],
+  "date": "2011-10-01",
+  "publication_types": [
+    "paper-conference"
+  ],
+  "publication": "*Proceedings of the 2nd International Workshop on Information Heterogeneity and Fusion in Recommender Systems - HetRec '11*",
+  "doi": "10.1145/2039320.2039328",
+  "abstract": "Movie recommender systems attempt to find movies which are of interest for their users. However, as new movies are added, and new users join movie recommendation services, the problem of recommending suitable items becomes increasingly harder. In this paper, we present a simple way of using a priori movie data in order to improve the accuracy of collaborative filtering recommender systems. The approach decreases the sparsity of the rating matrix by inferring personal ratings on tags assigned to movies. The new tag ratings are used to find which movies to recommend. Experiments performed on data from the movie recommendation community Moviepilot show a positive effect on the quality of recommended items."
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Third international workshop on health recommender systems (healthrecsys 2018)",
+  "authors": [
+    "David Elsweiler",
+    "Bernd Ludwig",
+    "alan",
+    "Hanna Schäfer",
+    "Helma Torkamaan",
+    "Christoph Trattner"
+  ],
+  "date": "2018-09-01",
+  "publication_types": [
+    "paper-conference"
+  ],
+  "publication": "*Proceedings of the 12th ACM Conference on Recommender Systems*",
+  "doi": "10.1145/3240323.3240336",
+  "abstract": "The 3rd International Workshop on Health Recommender Systems was held in conjunction with the 2018 ACM Conference on Recommender Systems in Vancouver, Canada. Following the two prior workshops in 2016 [4] and 2017 [2], the focus of this workshop is to deepen the discussion on health promotion, health care as well as health related methods. This workshop also aims to strengthen the HealthRecSys community, to engage representatives of other health domains into cross-domain collaborations, and to exchange and share infrastructure."
+}
