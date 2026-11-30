@@ -30,7 +30,7 @@ publication_types:
 publication: 'Proceedings of the 34th ACM Conference on User Modeling, Adaptation and Personalization'
 publication_short: 'UMAP 2026'
 
-doi: ''
+doi: '10.1145/3774935.3806149'
 
 abstract: "Social chatbots based on large language models are increasingly embedded in everyday platforms, yet how users develop trust in these systems over time remains unclear. We present a four-week longitudinal qualitative survey study (N = 27) of trust formation in Snapchat’s My AI, a socially embedded conversational agent. Our findings show that trust is shaped by perceived ability, conversational behavior, human-likeness, transparency, privacy concerns, and trust in the host platform. Trust does not remain stable, but evolves through interaction as users adapt their expectations, refine their prompting strategies, and actively regulate how and when they rely on the system. These processes reflect a continuous negotiation of trust, not a one-time evaluation. While conversational fluency supports engagement, excessive anthropomorphism and limited transparency can undermine trust over time. We synthesize these findings into a conceptual model that frames trust as a dynamic user state shaped by interaction context and expectations, with implications for the design of human-centered and adaptive conversational agents."
 
@@ -54,11 +54,7 @@ url_slides: ''
 url_source: ''
 url_video: ''
 
-links:
-- icon: 'acm'
-  icon_pack: ai
-  name: paper
-  url: https://dl.acm.org/doi/full/10.1145/3774935.3806149
+links: []
 
 
 # Publication image

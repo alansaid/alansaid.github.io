@@ -31,7 +31,7 @@ publication_types:
 publication: '*Transactions on Interactive Intelligent Systems*'
 publication_short: ''
 
-doi: ''
+doi: '10.1145/3779059'
 
 abstract: 'The adoption of Recommender Systems (RSs) in various domains has become increasingly popular, but concerns have been raised about their lack of transparency and interpretability. While significant advancements have been made in creating explainable RSs, there is still a shortage of automated approaches that can deliver meaningful and contextual human-centered explanations. Numerous studies have evaluated explanations based on human-generated recommendations and explanations to address this gap. However, such approaches do not scale for real-world systems. Building on recent research that exploits Large Language Models (LLMs) for RSs, we propose leveraging the conversational capabilities of ChatGPT to provide users with personalized, human-like, and meaningful explanations for recommended items. Our article presents a user study with 94 participants that measures users’ perceptions of ChatGPT-generated explanations when acting as a recommender system. Regarding recommendations, we assess whether users prefer ChatGPT over random (but popular) recommendations. Concerning explanations, we assess users’ perceptions of personalization, effectiveness, and persuasiveness. We also break down the explanations in its constituent arguments and investigate the differences in argument types between generic and user-specific explanations. Our results show that participants rated ChatGPT’s recommendations significantly higher than random ones. Surprisingly, user-based explanations that explicitly referenced participants’ preferences were not perceived as more personalized or persuasive than generic ones, except when the recommended movie was unfamiliar, where user-based explanations became more effective. Overall, our findings highlight both the promise and the limitations of using LLMs for generating personalized explanations, suggesting that personalization is most impactful when users lack prior knowledge of the item.'
 
@@ -54,11 +54,8 @@ url_slides: ''
 url_source: ''
 url_video: ''
 
-links:
-- icon: 'acm'
-  icon_pack: ai
-  name: paper
-  url: https://dl.acm.org/doi/full/10.1145/3779059
+links: []
+
 
 # Publication image
 # Add an image named `featured.jpg/png` to your page's folder then add a caption below.

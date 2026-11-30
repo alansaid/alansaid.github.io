@@ -1,5 +1,5 @@
 <li class="media-entry">
   {{ if eq .link_status "unavailable" }}<span>{{ .title }}</span>{{ else }}<a href="{{ .link }}">{{ .title }}</a>{{ end }}
   <p class="entry-meta">{{ .outlet }}{{ with .date }} · {{ . }}{{ end }}{{ with .language }} · {{ . }}{{ end }}{{ if eq .icon "audio" }} · Audio{{ else if eq .icon "video" }} · Video{{ end }}</p>
-  {{ with .comment }}<p class="entry-meta">{{ . }}</p>{{ end }}
+  {{ with .comment }}<p class="entry-meta">{{ . | markdownify }}</p>{{ end }}
 </li>
