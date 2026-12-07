@@ -62,7 +62,7 @@ function footer(base) {
         </div>
         <div class="footer-bottom">
           <span>© 2026 Alan Said · Gothenburg, Sweden</span>
-          <span>Recommender systems and personalization.</span>
+          <span>AI evaluation and recommender systems.</span>
         </div>
       </div>
     </footer>`;
@@ -84,7 +84,7 @@ function citationDialog() {
     </dialog>`;
 }
 export function layout(title, content, active = '', base = '', options = {}) {
-  const description = options.description || 'Alan Said is Professor of Computer Science at the University of Gothenburg. Research on recommender systems, evaluation, human experience and sustainability.';
+  const description = options.description || 'Alan Said is Professor of Computer Science at the University of Gothenburg. Research on the evaluation, costs and consequences of AI, with a focus on recommender systems.';
   const cites = options.citations ? citationDialog() : '';
   return html`<!DOCTYPE html>
     <html lang="en">
@@ -92,7 +92,7 @@ export function layout(title, content, active = '', base = '', options = {}) {
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width,initial-scale=1">
         <meta name="theme-color" content="#173f35">
-        <title>${e(title)}${title === 'Alan Said' ? ' — Recommender systems and personalization' : ' — Alan Said'}</title>
+        <title>${e(title)}${title === 'Alan Said' ? ' — Evaluation, costs and consequences of AI' : ' — Alan Said'}</title>
         <meta name="description" content="${e(description)}">${options.noIndex ? '<meta name="robots" content="noindex">' : '<link rel="canonical" href="%%PAGE_URL%%"><meta property="og:url" content="%%PAGE_URL%%">'}<meta property="og:type" content="${options.ogType || 'website'}">
         <meta property="og:site_name" content="Alan Said">
         <meta property="og:title" content="${e(title)}">

@@ -2,7 +2,7 @@
 import { intro } from './home.mjs';
 import { html } from '../lib/html.mjs';
 export function aboutPage() {
-  const bio = 'Alan Said is a Professor of Computer Science at the University of Gothenburg, Sweden. His research focuses on recommender systems and personalization: how they are evaluated, how people experience them, and their consequences for society and the environment. His work connects evaluation and reproducibility with questions about human preferences, trust, fairness and sustainability. He led the development of the university’s MSc programme in Human-Centered Artificial Intelligence.';
+  const bio = 'Alan Said is a Professor of Computer Science at the University of Gothenburg, Sweden. He studies how AI systems are evaluated, what they cost compared with what they deliver, and how they affect people and society, with most of his work in recommender systems and personalization. His work connects evaluation and reproducibility with questions about human preferences, trust, fairness and sustainability. He led the development of the university’s MSc programme in Human-Centered Artificial Intelligence.';
   const about = html`<div class="wrap">
       <header class="page-head">
         <span class="eyebrow">About</span>

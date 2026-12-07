@@ -36,8 +36,8 @@
       "label": "Evaluation & reproducibility",
       "name": "Evaluation and reproducibility",
       "question": "What does an evaluation result allow us to conclude?",
-      "short": "Evaluation methods, experimental choices and reproducibility in recommender-system research.",
-      "prose": "Evaluation depends on datasets, sampling, tuning and software as well as algorithms. I study how these choices shape comparisons and what evidence supports a reported improvement. This work spans reproducible benchmarking with RiVal, audits of experimental frameworks, and methods for interpreting partial or conflicting reproduction results.",
+      "short": "Evaluation methods, experimental choices and reproducibility in machine learning, studied mainly in recommender systems.",
+      "prose": "Evaluation depends on datasets, sampling, tuning and software as well as algorithms. I study how these choices shape comparisons and what evidence supports a reported improvement. This work spans reproducible benchmarking with RiVal, audits of experimental frameworks, and methods for interpreting partial or conflicting reproduction results. These questions apply across machine learning; recommender systems are where I study them.",
       "papers": [
         {
           "paper": "2026-said-reproducibility",
@@ -58,7 +58,7 @@
       "label": "People & personalization",
       "name": "People and personalization",
       "question": "What do people need from personalized systems?",
-      "short": "Human preferences, interaction and trust in personalized systems.",
+      "short": "Human preferences, interaction and trust in personalized and conversational AI systems.",
       "prose": "I study how preferences change over time and how people understand and trust personalized systems. Through studies of music listening, explanations and conversational agents, I examine when personalization helps, how context shapes its value, and how trust develops through use.",
       "papers": [
         {
@@ -79,8 +79,8 @@
       "id": "sustainability",
       "label": "Sustainability & responsibility",
       "name": "Sustainability and responsibility",
-      "question": "What should count as a cost or benefit of personalization?",
-      "short": "Energy use, carbon emissions and the societal consequences of personalization.",
+      "question": "What should count as a cost or benefit of AI-powered personalization?",
+      "short": "Energy use, carbon emissions and the societal consequences of AI-powered personalization.",
       "prose": "I examine the energy use and carbon footprint of recommender-system research and contribute measurement tools such as EMERS. I also study wider consequences: how personalization can encourage consumption, whose interests systems serve, and how people understand fairness criteria. These questions connect environmental measurement with system design and evaluation.",
       "papers": [
         {

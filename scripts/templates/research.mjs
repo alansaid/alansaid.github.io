@@ -8,10 +8,10 @@ export function researchPage() {
   const research = html`<div class="wrap">
       <header class="page-head research-head">
         <span class="eyebrow">Research</span>
-        <h1>Recommender systems<br>
-          <em>and personalization</em>
+        <h1>AI evaluation<br>
+          <em>and recommender systems</em>
         </h1>
-        <p class="lede">I connect reliable experimental evidence with people’s experiences and the environmental and societal consequences of personalized systems.</p>
+        <p class="lede">I connect reliable experimental evidence with people’s experiences and the environmental and societal consequences of AI systems, mainly in recommender systems and personalization.</p>
       </header>
       <nav class="topic-nav" aria-label="Research themes">${themes.map(t => `<a class="chip" href="#${t.id}">${e(t.label)}</a>`).join('')}</nav>${themes.map(t => html`<section class="research-section" id="${t.id}">
       <div>

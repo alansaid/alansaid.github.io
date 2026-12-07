@@ -5,14 +5,14 @@ import { authors, bySlug, e, safeURL, themes } from '../lib/helpers.mjs';
 import { drawings, orbit } from '../lib/illustrations.mjs';
 import { html } from '../lib/html.mjs';
 // The one-sentence research summary, also used on the About page.
-export const intro = 'I study recommender systems and personalization: how we evaluate them, how people experience them, and their consequences for society and the environment.';
+export const intro = 'I study how AI systems are evaluated, what they cost in computation and energy compared with what they deliver, and how they affect people and society. Most of my work builds on recommender systems and personalization.';
 export function homePage() {
   const home = html`<div class="wrap">
       <section class="hero">
         <div class="hero-copy reveal">
           <span class="eyebrow">Alan Said · University of Gothenburg</span>
-          <h1>What makes a<br>good recommender<br>
-            <em>system?</em>
+          <h1>Measuring progress
+            <em>in AI</em>
           </h1>
           <p class="hero-intro">${intro}</p>
           <div class="buttons">
@@ -33,7 +33,7 @@ export function homePage() {
         </figure>
       </section>
       <div class="hero-meta">
-        <span>Recommender systems. Human experience. Wider consequences.</span>
+        <span>Evaluation. Human experience. Costs and consequences.</span>
         <div class="meta-links">
           <a href="https://scholar.google.se/citations?user=j4cTzn0AAAAJ">Google Scholar</a>
           <a href="https://www.gu.se/en/about/find-staff/alansaid">University profile</a>
