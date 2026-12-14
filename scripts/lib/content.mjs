@@ -44,6 +44,10 @@ export const talks = folders('talks').map(slug => {
   for (const key of ['url_slides', 'url_video', 'url_pdf']) if (t[key] && t.files.includes(t[key])) t[key] = `assets/talks/${slug}/${t[key]}`;
   return t;
 }).sort(byDateThenSlug);
+for (const t of talks) for (const l of t.links || []) {
+  if (!/^https?:/.test(l.url || '')) throw new Error(`content/talks/${t.slug}/talk.json has a link without a web address.`);
+  if (l.paper ? !papers.some(p => p.slug === l.paper) : !l.title) throw new Error(`content/talks/${t.slug}/talk.json links to ${l.paper ? `a paper that does not exist: ${l.paper}` : `${l.url} without a title`}`);
+}
 for (const ref of [site.home.featured.paper, ...site.home.selected.map(x => x.paper), ...site.themes.flatMap(t => t.papers.map(x => x.paper))]) if (!papers.some(p => p.slug === ref)) throw new Error(`content/site.json mentions a paper that does not exist: ${ref}`);
 // Press entries with a working link; the media page and the homepage use these.
 export const usablePress = pressData.filter(p => /^https?:/.test(p.link || '') && !['broken', 'dead'].includes(p.link_status?.toLowerCase()));

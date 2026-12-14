@@ -8,7 +8,7 @@ export function talksPage() {
       <h2${langAttr(t)}>
         <a href="talks/${t.slug}.html">${e(t.title)}</a>
     </h2>
-    <p>${e(t.event || t.summary || '')}${t.location ? ' · ' + e(t.location) : ''}</p>
+    <p>${[t.event || t.summary, t.location].filter(Boolean).map(e).join(' · ')}</p>
     <div class="paper-actions">
       <a href="talks/${t.slug}.html">Talk details</a>${talkLinks(t)}</div>
     </article>`).join('');

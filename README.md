@@ -65,6 +65,15 @@ Create `content/talks/<YYYY-MM-DD>-<name>/talk.json`:
 }
 ```
 
+To list links on the talk page, add `links`. Each entry needs a `url` and either `paper` (a folder name in `content/papers`) or a `title`; `authors` and `source` describe links that aren't papers:
+
+```json
+"links": [
+  { "paper": "2025-said-still", "url": "https://arxiv.org/abs/2509.09414" },
+  { "title": "…", "authors": "…", "source": "Blog post, 2011", "url": "https://…" }
+]
+```
+
 To show a thumbnail, add `preview.jpg`, `preview.png` or `preview.webp` at any size. The build crops it to 5:3 from the centre and saves it as a 900 × 540 WebP; smaller images are kept at their own size, never enlarged. Put slides and other files in the same folder and link to them by file name.
 
 ## Press

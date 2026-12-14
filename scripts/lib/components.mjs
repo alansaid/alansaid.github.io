@@ -15,6 +15,18 @@ export function paperActions(p, base = '', buttons = false) {
   if (p.bibtex) links.push(`<button type="button" class="${buttons ? 'button secondary' : 'plain-button'}" data-cite="${e(p.slug)}" data-cite-src="${base}citations/${e(p.slug)}.bib">Cite</button><noscript><a href="${base}citations/${e(p.slug)}.bib">BibTeX</a></noscript>`);
   return links.join('');
 }
+// The "links" list in a talk.json: each entry has a url, and either a paper (folder name in content/papers) or a title.
+// "authors" and "source" describe links that aren't papers.
+export function talkReferences(t) {
+  if (!t.links?.length) return '';
+  const items = t.links.map(l => {
+    const p = l.paper && papers.find(x => x.slug === l.paper);
+    const eyebrow = e(p ? venueYear(p) : l.source || '');
+    const byline = p ? authors(p) : e(l.authors || '');
+    return `<div class="related-item">${eyebrow ? `<span class="eyebrow">${eyebrow}</span>` : ''}<a href="${safeURL(l.url)}">${e(l.title || p.title)}</a>${byline ? `<p class="related-authors">${byline}</p>` : ''}</div>`;
+  }).join('');
+  return `<h2 class="talk-links-head">Links</h2><div class="talk-links">${items}</div>`;
+}
 export function related(p, note, base = '') {
   if (!p) return '';
   return `<div class="related-item"><span class="eyebrow">${e(venueYear(p))}</span><a href="${base}papers/${p.slug}.html">${e(p.title)}</a><p class="related-authors">${authors(p)}</p>${note ? `<p>${e(note)}</p>` : ''}</div>`;

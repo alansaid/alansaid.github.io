@@ -1,0 +1,51 @@
+{
+  "title": "What We Optimize for in Artificial Intelligence",
+  "location": "University of Gothenburg",
+  "address": {
+    "city": "Gothenburg",
+    "country": "Sweden"
+  },
+  "abstract": "Recommender systems were first evaluated on how accurately they predicted ratings. Since then, the field has moved from ratings to rankings, from explicit to implicit feedback, and from relevance to engagement, while many of the assumptions about what makes a good recommendation have stayed the same. In this talk, I use recommender systems to look at what we optimize for in AI more broadly. I discuss what our metrics actually measure, who a system is better for when it serves several stakeholders, and what progress costs in energy, both in the computation behind a research result and in downstream effects such as product returns. I also show how much reported energy consumption depends on what is being measured. Finally, I discuss who decides what a system optimizes for, and why contributing to an outcome is not the same as being responsible for it.",
+  "date": "2026-12-14T10:00:00Z",
+  "language": "English",
+  "url_slides": "what-we-optimize-for-in-ai.pdf",
+  "note": "Metrics, energy and responsibility in recommender systems and AI.",
+  "links": [
+    {
+      "title": "Recommender Systems: We're doing it (all) wrong",
+      "authors": "Xavier Amatriain",
+      "source": "Blog post, 2011",
+      "url": "https://technocalifornia.blogspot.com/2011/04/recommender-systems-were-doing-it-all.html?view=classic"
+    },
+    {
+      "paper": "2025-said-still",
+      "url": "https://arxiv.org/abs/2509.09414"
+    },
+    {
+      "paper": "2024-vente-clicks",
+      "url": "https://dl.acm.org/doi/abs/10.1145/3640457.3688074"
+    },
+    {
+      "paper": "2026-wegmeth-carbon",
+      "url": "https://dl.acm.org/doi/full/10.1145/3768626"
+    },
+    {
+      "paper": "2026-said-personalization",
+      "url": "https://ceur-ws.org/Vol-4206/UMAP4GOOD-8.pdf"
+    },
+    {
+      "title": "Zeus: energy measurement and optimization for deep learning",
+      "source": "Software · ML.ENERGY Initiative",
+      "url": "https://ml.energy/zeus/"
+    },
+    {
+      "title": "CodeCarbon: measuring the carbon emissions of computing",
+      "source": "Software",
+      "url": "https://codecarbon.io/"
+    },
+    {
+      "paper": "2026-jannach-rs4good",
+      "url": "https://dl.acm.org/doi/10.1145/3746648"
+    }
+  ]
+}

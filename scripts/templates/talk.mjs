@@ -1,5 +1,5 @@
 // One page per talk.
-import { talkLinks } from '../lib/components.mjs';
+import { talkLinks, talkReferences } from '../lib/components.mjs';
 import { date, e, langAttr, year } from '../lib/helpers.mjs';
 import { html } from '../lib/html.mjs';
 export function talkPage(t) {
@@ -16,7 +16,7 @@ export function talkPage(t) {
         <div class="paper-actions">${talkLinks(t, '../')}</div>
       </header>
       <div class="detail-body">
-        <div>${t.abstract ? `<h2>About the talk</h2><p class="abstract"${langAttr(t)}>${e(t.abstract)}</p>` : `<p>${e(t.summary || t.title)}</p>`}${t.preview ? `<figure class="detail-preview"><img src="../${e(t.preview)}" alt="Presentation title slide: ${e(t.title)}" width="900" height="540"></figure>` : ''}</div>
+        <div>${t.abstract ? `<h2>About the talk</h2><p class="abstract"${langAttr(t)}>${e(t.abstract)}</p>` : `<p>${e(t.summary || t.title)}</p>`}${talkReferences(t)}${t.preview ? `<figure class="detail-preview"><img src="../${e(t.preview)}" alt="Presentation title slide: ${e(t.title)}" width="900" height="540"></figure>` : ''}</div>
         <aside class="detail-aside">
           <dl>
             <dt>Date</dt>

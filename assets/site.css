@@ -66,3 +66,4 @@
 .feature-paper .paper-authors,.mini-paper .paper-authors{font-size:.8rem;line-height:1.5;color:var(--muted);margin:-4px 0 11px}.paper-authors strong{font-weight:500;color:var(--ink)}.paper-authors+p{margin-top:0}
 /* Coverage grouped by topic on the media page */
 .press-topic{margin-bottom:38px}.press-topic>h3{font-size:1.25rem;margin:0 0 6px}.press-topic>.caption{margin-bottom:6px}.press-topic>.caption a{color:inherit}
+.talk-links-head{margin-top:48px}
