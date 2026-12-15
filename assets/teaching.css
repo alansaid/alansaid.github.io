@@ -52,8 +52,6 @@
 .supervision-section { display: grid; grid-template-columns: 1fr 1.5fr; gap: 80px; }
 .supervision-section h2 { font-size: 2.7rem; margin-top: 20px; }
 .supervision-section > div > p { color: var(--muted); font-size: 1rem; }
-.supervision-section .buttons { margin-top: 24px; }
-.supervision-section .phd-recruitment { font-size: .88rem; border-top: 1px solid var(--line); padding-top: 22px; margin-top: 27px; }
 @media (max-width: 1000px) {
   .programme-feature { gap: 35px; padding: 33px; }
   .programme-facts { padding-left: 30px; }

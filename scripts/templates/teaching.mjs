@@ -14,7 +14,7 @@ export function teachingPage(data, { e, bySlug }) {
       <a class="chip" href="#programme">Programme development</a>
       <a class="chip" href="#courses">Courses</a>
       <a class="chip" href="#student-research">Student research</a>
-      <a class="chip" href="#supervision">Supervision enquiries</a>
+      <a class="chip" href="#prospective-students">Prospective students</a>
     </nav>
 
     <section class="programme-feature" id="programme" aria-labelledby="programme-title">
@@ -80,9 +80,9 @@ export function teachingPage(data, { e, bySlug }) {
       </details>
     </section>
 
-    <section class="teaching-section supervision-section" id="supervision" aria-labelledby="supervision-title">
-      <div><span class="eyebrow">Supervision enquiries</span><h2 id="supervision-title">Thesis and project<br>supervision</h2></div>
-      <div><p>My supervision interests include recommender systems and personalization, evaluation and reproducibility, and human and societal perspectives on AI.</p><p>For thesis and project enquiries, get in touch with your programme and research interests.</p><div class="buttons"><a class="button" href="contact.html">Contact me</a></div><p class="phd-recruitment">PhD recruitment follows the university’s formal vacancy announcements. See <a href="https://www.gu.se/en/work-at-the-university-of-gothenburg/vacancies">University of Gothenburg vacancies</a> for advertised positions.</p></div>
+    <section class="teaching-section supervision-section" id="prospective-students" aria-labelledby="prospective-students-title">
+      <div><span class="eyebrow">PhD enquiries</span><h2 id="prospective-students-title">Prospective<br>students</h2></div>
+      <div><p>If you are interested in pursuing a PhD under my supervision, please check the <a href="https://www.gu.se/en/work-at-the-university-of-gothenburg/vacancies">University of Gothenburg vacancies page</a> before contacting me. All available PhD positions are advertised there.</p><p>If there is no advertised PhD position that lists me as a contact person, I do not currently have any openings. Please note that I am unable to consider unsolicited applications for PhD positions outside the university’s formal recruitment process.</p></div>
     </section>
   </div>`;
 }
