@@ -33,13 +33,15 @@ export function related(p, note, base = '') {
 }
 // Recent updates on the homepage are automatic: the newest paper, talk and highlighted press item ("selected": "true"
 // in content/press.json), unless a press entry has "homepage": "true", which pins it instead. Add "note" to a paper.json, talk.json or press entry to choose the line shown under it.
+// A paper dated in the future (not yet published) counts from its "accepted" date in paper.json and is shown as "Accepted".
 export function recentUpdates() {
   const soon = Date.now() + 864e5;
   const notFuture = x => (Date.parse(x.date) || 0) <= soon;
-  const paper = papers.find(notFuture), talk = talks.find(notFuture);
+  const paperWhen = p => notFuture(p) ? p.date : (p.accepted && notFuture({ date: p.accepted }) ? p.accepted : null);
+  const paper = papers.filter(paperWhen).sort((a, b) => paperWhen(b).localeCompare(paperWhen(a)))[0], talk = talks.find(notFuture);
   const press = usablePress.find(p => p.homepage && notFuture(p)) || usablePress.filter(p => p.selected && notFuture(p)).sort((a, b) => Date.parse(b.date) - Date.parse(a.date))[0];
   const items = [];
-  if (paper) { const others = paper.authors.filter(a => a !== 'alan').map(authorName); items.push({ date: paper.date, shown: paperDate(paper.date), label: `${kind(paper)} · ${shortVenue(paper)}`, title: paper.title, href: `papers/${paper.slug}.html`, text: paper.note || (others.length ? `With ${listNames(others)}.` : plain(paper.publication)) }); }
+  if (paper) { const others = paper.authors.filter(a => a !== 'alan').map(authorName); const accepted = !notFuture(paper); items.push({ date: paperWhen(paper), shown: paperDate(paperWhen(paper)), label: `${accepted ? 'Accepted' : kind(paper)} · ${shortVenue(paper)}`, title: paper.title, href: `papers/${paper.slug}.html`, text: paper.note || (others.length ? `With ${listNames(others)}.` : plain(paper.publication)) }); }
   if (talk) items.push({ date: talk.date, label: `Talk${talk.location ? ' · ' + talk.location : ''}`, title: talk.title, href: `talks/${talk.slug}.html`, text: talk.note || talk.summary || '' });
   if (press) items.push({ date: press.date, label: 'In the media', title: press.title, href: press.link, text: [press.outlet, press.note].filter(Boolean).join(' · ') });
   return items.sort((a, b) => Date.parse(b.date) - Date.parse(a.date)).map(i => `<article class="update"><time datetime="${isoDay(i.date)}">${i.shown || date(isoDay(i.date))}</time><div><span class="eyebrow">${e(i.label)}</span><h3><a href="${e(i.href)}">${e(i.title)}</a></h3><p>${e(i.text)}</p></div></article>`).join('');

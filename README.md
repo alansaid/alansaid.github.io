@@ -45,6 +45,7 @@ To override or add anything, create `paper.json` next to `cite.bib`:
 
 - A date is shown only as precisely as it is given: `2027-01-01` shows as 2027, and `2027-03-01` shows as March 2027.
 - Other fields: `title`, `abstract`, `publication`, `publication_types` (for example `["article-journal"]`), `doi`, `url_pdf`, `url_dataset`, `url_project`, `url_video`, `url_poster`.
+- For an accepted paper that isn't published yet, set `date` to the publication date and add `"accepted": "YYYY-MM-DD"`. It then appears in Recent updates as "Accepted" from that date.
 - To host a PDF, put it in the paper's folder and link to it by its file name, as in `"url": "paper.pdf"`.
 
 ## Add a talk
